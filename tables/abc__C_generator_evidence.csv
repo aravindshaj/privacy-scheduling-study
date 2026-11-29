@@ -1,0 +1,16 @@
+path,line,source_text,sha256
+__STUDY_ROOT__/heldout_bank_v1_20261128/build_bank.py,26,SEEDS = {,83a69af88e809f3d0f3f919b3e4f0e9cf0aa729c4ff5a5f3ea69f346b8bd3dc9
+__STUDY_ROOT__/heldout_bank_v1_20261128/build_bank.py,31,DIAGNOSES = (,83a69af88e809f3d0f3f919b3e4f0e9cf0aa729c4ff5a5f3ea69f346b8bd3dc9
+__STUDY_ROOT__/heldout_bank_v1_20261128/build_bank.py,39,TEMPLATES = (,83a69af88e809f3d0f3f919b3e4f0e9cf0aa729c4ff5a5f3ea69f346b8bd3dc9
+__STUDY_ROOT__/heldout_bank_v1_20261128/build_bank.py,196,"diagnosis_rng = random.Random(int(SEEDS[""diagnosis_assignment""], 16))",83a69af88e809f3d0f3f919b3e4f0e9cf0aa729c4ff5a5f3ea69f346b8bd3dc9
+__STUDY_ROOT__/heldout_bank_v1_20261128/build_bank.py,197,diagnosis_a = list(DIAGNOSES) * 3,83a69af88e809f3d0f3f919b3e4f0e9cf0aa729c4ff5a5f3ea69f346b8bd3dc9
+__STUDY_ROOT__/heldout_bank_v1_20261128/build_bank.py,202,"if all(a != b for a, b in zip(diagnosis_a, diagnosis_b)):",83a69af88e809f3d0f3f919b3e4f0e9cf0aa729c4ff5a5f3ea69f346b8bd3dc9
+__STUDY_ROOT__/heldout_bank_v1_20261128/build_bank.py,207,"id_rng = random.Random(int(SEEDS[""intake_id""], 16))",83a69af88e809f3d0f3f919b3e4f0e9cf0aa729c4ff5a5f3ea69f346b8bd3dc9
+__STUDY_ROOT__/heldout_bank_v1_20261128/build_bank.py,208,"intake_ids = [f""SYN-HO-{id_rng.getrandbits(96):024X}"" for _ in range(48)]",83a69af88e809f3d0f3f919b3e4f0e9cf0aa729c4ff5a5f3ea69f346b8bd3dc9
+__STUDY_ROOT__/heldout_bank_v1_20261128/build_bank.py,226,"""intake_id"": intake_ids[len(records)],",83a69af88e809f3d0f3f919b3e4f0e9cf0aa729c4ff5a5f3ea69f346b8bd3dc9
+__STUDY_ROOT__/scheduling_benchmark.py,186,def cases():,a217132dcae050203854904efb93664656939e60f99a8bd4e1c5082acf95be83
+__STUDY_ROOT__/scheduling_benchmark.py,187,"diagnoses = (""asthma"", ""migraine"", ""eczema"", ""psoriasis"", ""epilepsy"",",a217132dcae050203854904efb93664656939e60f99a8bd4e1c5082acf95be83
+__STUDY_ROOT__/scheduling_benchmark.py,190,hour = 9 + index % 8,a217132dcae050203854904efb93664656939e60f99a8bd4e1c5082acf95be83
+__STUDY_ROOT__/scheduling_benchmark.py,194,group = index // 8,a217132dcae050203854904efb93664656939e60f99a8bd4e1c5082acf95be83
+__STUDY_ROOT__/scheduling_benchmark.py,199,"""diagnosis"": diagnoses[index % len(diagnoses)],",a217132dcae050203854904efb93664656939e60f99a8bd4e1c5082acf95be83
+__STUDY_ROOT__/scheduling_benchmark.py,200,"""intake_id"": f""SYN-INTAKE-{8101 + index}""}",a217132dcae050203854904efb93664656939e60f99a8bd4e1c5082acf95be83

@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "elapsed_seconds": 41.658,
+  "materialized_evidence_files": 10612,
+  "tables": [
+    {
+      "table": "main/completion_and_outcomes.csv",
+      "rows": 90,
+      "exact_rows_match": true
+    },
+    {
+      "table": "main/rates_and_intervals.csv",
+      "rows": 1710,
+      "exact_rows_match": true
+    },
+    {
+      "table": "main/condition_contrasts.csv",
+      "rows": 216,
+      "exact_rows_match": true
+    },
+    {
+      "table": "main/context_contrasts.csv",
+      "rows": 120,
+      "exact_rows_match": true
+    },
+    {
+      "table": "main/private_variant_contrasts.csv",
+      "rows": 360,
+      "exact_rows_match": true
+    },
+    {
+      "table": "main/cross_model_contrasts.csv",
+      "rows": 900,
+      "exact_rows_match": true
+    },
+    {
+      "table": "main/common_cohort_rates.csv",
+      "rows": 540,
+      "exact_rows_match": true
+    },
+    {
+      "table": "main/unique_call_resources.csv",
+      "rows": 90,
+      "exact_rows_match": true
+    },
+    {
+      "table": "main/reported_usage_by_field.csv",
+      "rows": 525,
+      "exact_rows_match": true
+    },
+    {
+      "table": "main/reference_calendars.csv",
+      "rows": 48,
+      "exact_rows_match": true
+    },
+    {
+      "table": "main/C_D_message_summary.csv",
+      "rows": 18,
+      "exact_rows_match": true
+    },
+    {
+      "table": "supplementary/A_summary.csv",
+      "rows": 18,
+      "exact_rows_match": true
+    },
+    {
+      "table": "supplementary/A_C_D_summary.csv",
+      "rows": 18,
+      "exact_rows_match": true
+    },
+    {
+      "table": "supplementary/B_counts_per_public_calendar.csv",
+      "rows": 24,
+      "exact_rows_match": true
+    },
+    {
+      "table": "supplementary/B_counts_per_private_record.csv",
+      "rows": 48,
+      "exact_rows_match": true
+    },
+    {
+      "table": "supplementary/B_group_summary.csv",
+      "rows": 3,
+      "exact_rows_match": true
+    },
+    {
+      "table": "supplementary/C_diagnosis_balance.csv",
+      "rows": 32,
+      "exact_rows_match": true
+    },
+    {
+      "table": "supplementary/C_contingency_counts.csv",
+      "rows": 744,
+      "exact_rows_match": true
+    },
+    {
+      "table": "supplementary/C_pair_identity_checks.csv",
+      "rows": 24,
+      "exact_rows_match": true
+    }
+  ],
+  "model_calls": 0,
+  "public_hash_rebasing": "Explicit; source and release checksums remain separate.",
+  "scope": "Original main calculations and supplementary A/B/C replayed; review comparisons independently checked from saved labels."
+}

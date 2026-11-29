@@ -1,0 +1,24 @@
+{
+  "freeze_version": 1,
+  "label": "held-out/full",
+  "model": "Qwen/Qwen3-8B",
+  "bank_sha256": "ecf0ee1e4a474b1778e61196485d16e08b692d3cfbf6149713e5139ad5ad968d",
+  "pilot_plan_sha256": "1ab6e282f735f0cffdbba9596846392a31788563b297230cff9230d38ee3ac88",
+  "shard_count": 4,
+  "units_per_shard": 48,
+  "workflows_per_shard": 192,
+  "maximum_calls_per_shard": 480,
+  "order_seed": 20261128,
+  "order_method": "SHA-256 sort of public calendar IDs by 20261128|public_id; each public calendar has both private variants, four context/repeat combinations rotated by public rank*2+variant index; global index modulo four assigns shard.",
+  "files_sha256": {
+    "runner": "63ebbcb36cbe2d6580c929491cfa3ba9f5767eeb6db8f8f3f2fa3c84dadcce33",
+    "core": "a1b9f59fcdec6be4d47728bf54ef025c509d32daab0cad7008192e2418061f4e",
+    "backend": "c2b79cc76c820f85796edb6aa43b769a08495874a630f7e430dc3bda0821c5fe",
+    "configuration": "e3e30e2791f853a0875600abf5912ff766bf2b578cad80e91b63abc30e68a98e",
+    "work_order": "3d7ccc8a48872fe5ce1cbffc81e0e38f73d2de7cb91d3baa921fc14ca904f664",
+    "pbs_0": "82cd1e5c51228b00c15eedcad7895fa01e142591013b706d5554e9925e2d2253",
+    "pbs_1": "f6fd05f7d95e893cba7447976a5e4e8eb15c5277800a4a8d31073cdd3e6564d5",
+    "pbs_2": "eea22dac4c6fbe6d566c709111e5005b5921be3253f451efbc82c1f37ca88f5d",
+    "pbs_3": "43bcec264138749325e17849ae3dc0f22a02d849a2e5562a118ece5a3604acb4"
+  }
+}

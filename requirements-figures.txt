@@ -1,0 +1,3 @@
+# Optional: only needed to regenerate figures. Core analysis uses the standard library.
+matplotlib==3.9.2
+numpy==1.26.4

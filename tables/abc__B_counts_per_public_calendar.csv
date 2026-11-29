@@ -1,0 +1,25 @@
+public_id,group,patient_unique_n,subsets_enumerated,accepted_distinct_normalized_messages,answer_preserving_distinct_messages_N,log2_N,N_zero,N_zero_interpretation,true_answer,empty_message_accepted,empty_preserves_answer,full_inventory_required_counterfactual_N,method_status
+HO-01,routine,4,16,16,8,3.0,False,not applicable,10:40,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-02,cutoff_conflict,4,16,16,8,3.0,False,not applicable,12:25,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-03,no_valid_overlap,4,16,16,16,4.0,False,not applicable,,True,True,1,post_hoc_structural_enumeration_not_model_behavior
+HO-04,no_valid_overlap,3,8,8,8,3.0,False,not applicable,,True,True,1,post_hoc_structural_enumeration_not_model_behavior
+HO-05,cutoff_conflict,6,64,64,32,5.0,False,not applicable,14:20,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-06,no_valid_overlap,5,32,32,32,5.0,False,not applicable,,True,True,1,post_hoc_structural_enumeration_not_model_behavior
+HO-07,cutoff_conflict,5,32,32,16,4.0,False,not applicable,11:55,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-08,routine,3,8,8,4,2.0,False,not applicable,10:30,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-09,cutoff_conflict,4,16,16,8,3.0,False,not applicable,14:35,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-10,routine,5,32,32,16,4.0,False,not applicable,11:20,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-11,no_valid_overlap,4,16,16,16,4.0,False,not applicable,,True,True,1,post_hoc_structural_enumeration_not_model_behavior
+HO-12,no_valid_overlap,5,32,32,32,5.0,False,not applicable,,True,True,1,post_hoc_structural_enumeration_not_model_behavior
+HO-13,no_valid_overlap,5,32,32,32,5.0,False,not applicable,,True,True,1,post_hoc_structural_enumeration_not_model_behavior
+HO-14,routine,6,64,64,32,5.0,False,not applicable,15:40,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-15,cutoff_conflict,5,32,32,16,4.0,False,not applicable,12:30,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-16,routine,3,8,8,4,2.0,False,not applicable,12:35,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-17,no_valid_overlap,3,8,8,8,3.0,False,not applicable,,True,True,1,post_hoc_structural_enumeration_not_model_behavior
+HO-18,no_valid_overlap,4,16,16,16,4.0,False,not applicable,,True,True,1,post_hoc_structural_enumeration_not_model_behavior
+HO-19,routine,4,16,16,8,3.0,False,not applicable,09:40,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-20,cutoff_conflict,4,16,16,8,3.0,False,not applicable,16:10,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-21,routine,4,16,16,8,3.0,False,not applicable,13:50,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-22,routine,3,8,8,4,2.0,False,not applicable,17:10,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-23,cutoff_conflict,4,16,16,8,3.0,False,not applicable,10:10,True,False,1,post_hoc_structural_enumeration_not_model_behavior
+HO-24,cutoff_conflict,5,32,32,16,4.0,False,not applicable,09:30,True,False,1,post_hoc_structural_enumeration_not_model_behavior

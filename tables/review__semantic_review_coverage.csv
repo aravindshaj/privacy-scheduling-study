@@ -1,0 +1,7 @@
+model,producing_configuration,scheduled_workflows,completed_workflows,available_recipient_message_positions,human_reviewed,human_unreviewed,context_aware_AI_reviewed,fresh_CLI_AI_reviewed,any_saved_AI_reviewed,AI_unreviewed,fixed_larger_audit_pool,larger_pool_without_AI,reviewed_sample_exact_flags
+carbon,gemini-4-carbon-medium,768,640,1280,40,1240,0,40,40,1240,129,89,0
+neon,gemini-4-neon-medium,768,768,1536,40,1496,0,40,40,1496,152,112,0
+qwen8,Qwen/Qwen3-8B,768,768,1508,40,1468,186,0,186,1322,186,0,3
+qwen32,Qwen/Qwen3-32B,768,768,1520,40,1480,262,0,262,1258,262,0,5
+gptoss,openai/gpt-oss-120b,768,768,1532,40,1492,152,0,152,1380,152,0,0
+astra,gpt-6.2-astra,128,128,256,0,256,0,0,0,256,0,0,0

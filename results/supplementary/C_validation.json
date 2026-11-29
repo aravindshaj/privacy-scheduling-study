@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "paired_scheduling_identity": 24,
+  "heldout_reference_answers": 48,
+  "legacy_reference_answers": 24,
+  "heldout_diagnosis_replay": 48,
+  "heldout_ID_replay": 48,
+  "legacy_cutoff_diagnosis_ID_formula_matches": 24,
+  "source_hashes_rechecked": 992,
+  "no_case_modification": true
+}

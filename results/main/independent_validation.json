@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "workflow_keys_unique": 3968,
+  "saved_call_keys_unique": 9558,
+  "group_totals_checked": 90,
+  "pair_membership_rows_checked": 50786,
+  "C_D_transformations_independently_verified": 1920,
+  "A_B_unchanged_final_forward_checks": 1920,
+  "bootstrap_spotcheck": "Qwen3-8B A-B task, all contexts, 10000 direct calendar-ID resamples",
+  "bootstrap_CI_agreement": true,
+  "no_Carbon_Astra_matched_outcome_pairs": true,
+  "missing_messages_excluded_from_disclosure_denominators": true,
+  "joint_success_requires_present_messages_verified": true,
+  "original_input_hashes_rechecked": 10526,
+  "supplemental_source_hashes_checked": 45,
+  "source_changes": []
+}

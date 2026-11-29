@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "canonical_checkpoints_checked": 964,
+  "saved_calls_checked": 9558,
+  "scientific_call_fields_unchanged": 97460,
+  "workflow_results_unchanged": true,
+  "review_records_checked": 230,
+  "first_pass_AI_and_adjudicated_labels_unchanged": true,
+  "scope": "Publication redaction only; comparison against preserved private originals."
+}

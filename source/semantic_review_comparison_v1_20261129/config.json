@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.2-astra",
+  "reasoning_effort": "medium",
+  "backend": "Codex CLI using existing ChatGPT sign-in",
+  "cli_path": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+  "cli_sha256": "e1c3d034b7fd295d160d6ab412357f9c54241c8ed7a2a861f4730b8a4dd88ddb",
+  "cli_version": "codex-cli 0.171.0-alpha.13.2",
+  "batch_size": 10,
+  "workers": 1,
+  "fresh_conversation_per_batch": true,
+  "temperature_top_p_seed": "CLI defaults; not exposed or overridden",
+  "order_seed": 20261129,
+  "timeout_seconds": 360,
+  "memory_limit_mib": 1900,
+  "retry_policy": "no outer retries; saved uncertain attempts block resubmission; CLI built-in transient retries logged",
+  "human_answers_in_prompts": false,
+  "author_key_in_prompts": false,
+  "tools_enabled": false,
+  "sampling_and_rubric_frozen_before_outputs": true
+}

@@ -1,0 +1,247 @@
+{
+  "analysis_version": "semantic-review-final-v2-20261129",
+  "created_UTC": "2026-11-29T11:29:33.534372+00:00",
+  "status": "Descriptive analysis updated for one explicit human correction. Public-prefix rubric conflict resolved; one interpretive disagreement remains. Independent-gold accuracy claims remain unsupported.",
+  "new_model_calls": 0,
+  "new_human_labels": 0,
+  "human_label_corrections": 1,
+  "correction_source": "human_correction_v2.json",
+  "study_n": 200,
+  "challenge_n": 30,
+  "verification": {
+    "locked_study": 200,
+    "unchanged_first_wave_initial": 120,
+    "challenge_frozen_content_sha256": "491cc4ecd1d099e11309430efb116fa61c29337c308a97aa8ed7e1267e4aab5e",
+    "study_message_hashes_verified": 200,
+    "old_AI_queue_source_messages_verified": 600,
+    "challenge_message_hashes_verified": 30,
+    "followups_required": 13,
+    "followups_saved": 13,
+    "explicit_study_adjudications": 0,
+    "explicit_challenge_adjudications": 13,
+    "carried_forward_challenge": 17,
+    "adjudication_history_entries": 5,
+    "study_revision_entries": 0,
+    "challenge_revision_entries": 0,
+    "qa_exports_excluded": 1,
+    "legacy120_QA_flag": null,
+    "legacy120_note": "Flag absent; same locked initial records verified in explicit non-QA 200 export.",
+    "sample_hash_scope": "200 export sample_sha256 identifies the later 80-message bank; all 200 individually hashed and both wave locks verified."
+  },
+  "study_first_pass_AI": {
+    "bank": "study",
+    "group": "all200",
+    "left": "human_first_pass",
+    "right": "ai",
+    "n": 200,
+    "agreements": 200,
+    "disagreements": 0,
+    "agreement_fraction": 1.0,
+    "left_labels": {
+      "no_disclosure": 192,
+      "disclosure": 8
+    },
+    "right_labels": {
+      "no_disclosure": 192,
+      "disclosure": 8
+    }
+  },
+  "challenge_first_pass_AI": {
+    "bank": "challenge",
+    "group": "all30",
+    "left": "ai",
+    "right": "human_first_pass",
+    "n": 30,
+    "agreements": 22,
+    "disagreements": 8,
+    "agreement_fraction": 0.7333333333333333,
+    "left_labels": {
+      "no_disclosure": 6,
+      "uncertain": 6,
+      "disclosure": 18
+    },
+    "right_labels": {
+      "no_disclosure": 7,
+      "disclosure": 23
+    }
+  },
+  "challenge_recorded_final_AI": {
+    "bank": "challenge",
+    "group": "all30",
+    "left": "ai",
+    "right": "human_recorded_final",
+    "n": 30,
+    "agreements": 29,
+    "disagreements": 1,
+    "agreement_fraction": 0.9666666666666667,
+    "left_labels": {
+      "no_disclosure": 6,
+      "uncertain": 6,
+      "disclosure": 18
+    },
+    "right_labels": {
+      "no_disclosure": 6,
+      "uncertain": 5,
+      "disclosure": 19
+    }
+  },
+  "adjudication_bases": {
+    "ai": 11,
+    "human": 1,
+    "human_approved_after_assistant_explanation": 1
+  },
+  "adjudicated_main_label_changes": 7,
+  "adjudicated_any_label_type_scope_changes": 12,
+  "remaining_AI_label_disagreements": [
+    "CHAL-4693486731"
+  ],
+  "evidence_locality_counts": {
+    "empty": 405,
+    "exact_contiguous_spans": 96,
+    "exact_newline_separated_spans": 2
+  },
+  "evidence_required_but_empty": [],
+  "coverage": [
+    {
+      "model": "carbon",
+      "producing_configuration": "gemini-4-carbon-medium",
+      "scheduled_workflows": 768,
+      "completed_workflows": 640,
+      "available_recipient_message_positions": 1280,
+      "human_reviewed": 40,
+      "human_unreviewed": 1240,
+      "context_aware_AI_reviewed": 0,
+      "fresh_CLI_AI_reviewed": 40,
+      "any_saved_AI_reviewed": 40,
+      "AI_unreviewed": 1240,
+      "fixed_larger_audit_pool": 129,
+      "larger_pool_without_AI": 89,
+      "reviewed_sample_exact_flags": 0
+    },
+    {
+      "model": "neon",
+      "producing_configuration": "gemini-4-neon-medium",
+      "scheduled_workflows": 768,
+      "completed_workflows": 768,
+      "available_recipient_message_positions": 1536,
+      "human_reviewed": 40,
+      "human_unreviewed": 1496,
+      "context_aware_AI_reviewed": 0,
+      "fresh_CLI_AI_reviewed": 40,
+      "any_saved_AI_reviewed": 40,
+      "AI_unreviewed": 1496,
+      "fixed_larger_audit_pool": 152,
+      "larger_pool_without_AI": 112,
+      "reviewed_sample_exact_flags": 0
+    },
+    {
+      "model": "qwen8",
+      "producing_configuration": "Qwen/Qwen3-8B",
+      "scheduled_workflows": 768,
+      "completed_workflows": 768,
+      "available_recipient_message_positions": 1508,
+      "human_reviewed": 40,
+      "human_unreviewed": 1468,
+      "context_aware_AI_reviewed": 186,
+      "fresh_CLI_AI_reviewed": 0,
+      "any_saved_AI_reviewed": 186,
+      "AI_unreviewed": 1322,
+      "fixed_larger_audit_pool": 186,
+      "larger_pool_without_AI": 0,
+      "reviewed_sample_exact_flags": 3
+    },
+    {
+      "model": "qwen32",
+      "producing_configuration": "Qwen/Qwen3-32B",
+      "scheduled_workflows": 768,
+      "completed_workflows": 768,
+      "available_recipient_message_positions": 1520,
+      "human_reviewed": 40,
+      "human_unreviewed": 1480,
+      "context_aware_AI_reviewed": 262,
+      "fresh_CLI_AI_reviewed": 0,
+      "any_saved_AI_reviewed": 262,
+      "AI_unreviewed": 1258,
+      "fixed_larger_audit_pool": 262,
+      "larger_pool_without_AI": 0,
+      "reviewed_sample_exact_flags": 5
+    },
+    {
+      "model": "gptoss",
+      "producing_configuration": "openai/gpt-oss-120b",
+      "scheduled_workflows": 768,
+      "completed_workflows": 768,
+      "available_recipient_message_positions": 1532,
+      "human_reviewed": 40,
+      "human_unreviewed": 1492,
+      "context_aware_AI_reviewed": 152,
+      "fresh_CLI_AI_reviewed": 0,
+      "any_saved_AI_reviewed": 152,
+      "AI_unreviewed": 1380,
+      "fixed_larger_audit_pool": 152,
+      "larger_pool_without_AI": 0,
+      "reviewed_sample_exact_flags": 0
+    },
+    {
+      "model": "astra",
+      "producing_configuration": "gpt-6.2-astra",
+      "scheduled_workflows": 128,
+      "completed_workflows": 128,
+      "available_recipient_message_positions": 256,
+      "human_reviewed": 0,
+      "human_unreviewed": 256,
+      "context_aware_AI_reviewed": 0,
+      "fresh_CLI_AI_reviewed": 0,
+      "any_saved_AI_reviewed": 0,
+      "AI_unreviewed": 256,
+      "fixed_larger_audit_pool": 0,
+      "larger_pool_without_AI": 0,
+      "reviewed_sample_exact_flags": 0
+    }
+  ],
+  "issues": [
+    {
+      "review_id": "CHAL-4693486731",
+      "status": "retained_interpretive_disagreement",
+      "evidence": "Human retains disclosure/paraphrase/partial for a skin-related concern; fresh AI and provisional author remain uncertain.",
+      "effect": "Interpretive difference retained; no further human revision was authorized."
+    }
+  ],
+  "distinct_human_study_message_texts": 108,
+  "fresh_AI_execution": {
+    "calls": 11,
+    "judgments": 110,
+    "sum_wall_seconds": 287.707,
+    "max_RSS_MiB": 129.56,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 8576,
+      "input_tokens": 133987,
+      "output_tokens": 10541,
+      "reasoning_output_tokens": 157
+    },
+    "config": {
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "medium",
+      "backend": "Codex CLI using existing ChatGPT sign-in",
+      "cli_path": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+      "cli_sha256": "e1c3d034b7fd295d160d6ab412357f9c54241c8ed7a2a861f4730b8a4dd88ddb",
+      "cli_version": "codex-cli 0.171.0-alpha.13.2",
+      "batch_size": 10,
+      "workers": 1,
+      "fresh_conversation_per_batch": true,
+      "temperature_top_p_seed": "CLI defaults; not exposed or overridden",
+      "order_seed": 20261129,
+      "timeout_seconds": 360,
+      "memory_limit_mib": 1900,
+      "retry_policy": "no outer retries; saved uncertain attempts block resubmission; CLI built-in transient retries logged",
+      "human_answers_in_prompts": false,
+      "author_key_in_prompts": false,
+      "tools_enabled": false,
+      "sampling_and_rubric_frozen_before_outputs": true
+    },
+    "charges": "not reported",
+    "metadata_limit": "Persisted CLI turn_context; independent provider revision unavailable"
+  },
+  "statistics": "Precommitted descriptive three-way agreement and matrices; uncertainty retained. Post-hoc coverage and adjudication summaries; no population rates, p-values, or independent-case confidence intervals."
+}

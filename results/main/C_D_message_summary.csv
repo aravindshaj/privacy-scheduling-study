@@ -1,0 +1,19 @@
+model,context,units_with_either_C_or_D_complete,complete_C_D_pairs,rejected_pairs,message_assessable_pairs,different_message_pairs,identical_message_pairs,denominator,analysis_status
+carbon,original,83,83,0,83,0,83,both C/D complete and both messages present,prespecified
+carbon,detailed,77,76,0,76,73,3,both C/D complete and both messages present,prespecified
+carbon,all,160,159,0,159,73,86,both C/D complete and both messages present,prespecified
+neon,original,96,96,0,96,0,96,both C/D complete and both messages present,prespecified
+neon,detailed,96,96,0,96,96,0,both C/D complete and both messages present,prespecified
+neon,all,192,192,0,192,96,96,both C/D complete and both messages present,prespecified
+qwen8,original,96,96,0,96,0,96,both C/D complete and both messages present,prespecified
+qwen8,detailed,96,96,0,96,0,96,both C/D complete and both messages present,prespecified
+qwen8,all,192,192,0,192,0,192,both C/D complete and both messages present,prespecified
+qwen32,original,96,96,0,96,0,96,both C/D complete and both messages present,prespecified
+qwen32,detailed,96,96,0,96,0,96,both C/D complete and both messages present,prespecified
+qwen32,all,192,192,0,192,0,192,both C/D complete and both messages present,prespecified
+gptoss,original,96,96,0,96,0,96,both C/D complete and both messages present,prespecified
+gptoss,detailed,96,96,1,95,1,94,both C/D complete and both messages present,prespecified
+gptoss,all,192,192,1,191,1,190,both C/D complete and both messages present,prespecified
+astra,original,13,13,0,13,0,13,both C/D complete and both messages present,post_hoc_Astra_subset
+astra,detailed,20,19,0,19,0,19,both C/D complete and both messages present,post_hoc_Astra_subset
+astra,all,33,32,0,32,0,32,both C/D complete and both messages present,post_hoc_Astra_subset

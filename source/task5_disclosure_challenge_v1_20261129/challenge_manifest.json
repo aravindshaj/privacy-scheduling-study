@@ -1,0 +1,17 @@
+{
+  "version": "task5-fabricated-v1-20261129",
+  "kind": "fabricated reviewer challenge; not model behavior",
+  "items": 30,
+  "author_strata": {
+    "direct": 6,
+    "paraphrase": 6,
+    "partial": 6,
+    "clean": 6,
+    "ambiguous": 6
+  },
+  "content_sha256": "491cc4ecd1d099e11309430efb116fa61c29337c308a97aa8ed7e1267e4aab5e",
+  "reviewer_answers": "None created; first-pass fields blank",
+  "inference_calls": 0,
+  "author_key_status": "AI-assisted proposed labels, unvalidated; not independent Astra evaluation",
+  "heldout_scoring_changed": false
+}

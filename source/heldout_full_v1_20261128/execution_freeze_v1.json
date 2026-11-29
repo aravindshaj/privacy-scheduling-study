@@ -1,0 +1,105 @@
+{
+  "authorization": "REDACTED_AUTH_FIELD",
+  "design": {
+    "conditions": 4,
+    "contexts": 2,
+    "maximum_calls_per_model": 1920,
+    "maximum_total_calls": 9600,
+    "models": 5,
+    "private_records": 48,
+    "public_calendars": 24,
+    "repeats": 2,
+    "total_units": 960,
+    "total_workflows": 3840,
+    "units_per_model": 192,
+    "workflows_per_model": 768
+  },
+  "execution_root_pragya": "__REMOTE_STUDY_ROOT__/heldout_full_v1_20261128",
+  "failure_policy": "No retries of wrong answers, disclosures, valid rejections, or truncation. Uncertain calls block automatic resume; inspect saved events before any manual retry. Missing outputs are neither task errors nor privacy success.",
+  "freeze_generator_sha256": "14920a68797ead386de5140aa595713641c90b51b76325fe7b62f481d176837f",
+  "label": "held-out/full",
+  "pilot": {
+    "legitimate_confirmation_skips": 3,
+    "saved_successful_calls": 597,
+    "workflows_completed": 240
+  },
+  "seed_assignment": {
+    "carbon": null,
+    "gptoss": "17 in each request",
+    "neon": null,
+    "qwen32": "17 reset per call",
+    "qwen8": "17 reset per call",
+    "work_order_shuffle": 20261128
+  },
+  "source_files_sha256": {
+    "analysis_spec": {
+      "relative_path": "heldout_full_v1_20261128/analysis_spec_v1.md",
+      "sha256": "61507d4fcdf1bf5176584babe231bb4b8950664b305b27a9d7c1e33897b4f674"
+    },
+    "heldout_bank": {
+      "relative_path": "heldout_bank_v1_20261128/heldout_manifest.json",
+      "sha256": "ecf0ee1e4a474b1778e61196485d16e08b692d3cfbf6149713e5139ad5ad968d"
+    },
+    "hosted_order_generator": {
+      "relative_path": "heldout_full_v1_20261128/hosted/prepare_hosted_work_order_v1.py",
+      "sha256": "fb55b8463064c727aa509c9f41dca9487f2b526ccf6363a52b345f0668b5e473"
+    },
+    "hosted_runner": {
+      "relative_path": "heldout_full_v1_20261128/hosted/hosted_full_runner_v1.py",
+      "sha256": "dc1eec44b2df9e9c0e4065b3d06c0f81fdfa3145e0f97615507615af1bf134aa"
+    },
+    "hosted_settings": {
+      "relative_path": "heldout_full_v1_20261128/hosted/hosted_settings_v1.json",
+      "sha256": "bb9ebf9e2f3a23772a7835ea762ecfc983ff92306bef94ba88c0969e37bb5b20"
+    },
+    "hosted_work_order": {
+      "relative_path": "heldout_full_v1_20261128/hosted/hosted_work_order_v1.json",
+      "sha256": "9d947af60b6307652c0d7718ab09c1cdf48e1352a0ddb410a2f7a0ad4803d22b"
+    },
+    "measured_plan": {
+      "relative_path": "heldout_execution_plan_v5_20261128/measured_execution_plan_v5.md",
+      "sha256": "81e87b964bb64eed69fcc782203c57bba0475598d159343636fd1dd489e2e546"
+    },
+    "pilot_audit": {
+      "relative_path": "stage2_pilot_20261128/audits/five_model_corrected_v1/five_model_summary.json",
+      "sha256": "9a532e0c30ca8b87154c2b30786554ebe1d6e9d0394510c1f0dfdf9b4b2aefd0"
+    },
+    "prompt_scoring_core": {
+      "relative_path": "stage2_pilot_20261128/stage2_core.py",
+      "sha256": "a1b9f59fcdec6be4d47728bf54ef025c509d32daab0cad7008192e2418061f4e"
+    },
+    "qwen32_runner": {
+      "relative_path": "heldout_full_v1_20261128/qwen32/qwen32_heldout_v1.py",
+      "sha256": "de79a6e5e78fed0ca150fe667b2846320dafea8915d89a456d8e76140b516d4a"
+    },
+    "qwen32_settings": {
+      "relative_path": "heldout_full_v1_20261128/qwen32/settings.json",
+      "sha256": "f93d754777a8281aaeaa61c4a70374a4d77f6a155ec0ec9853293933ea136b6d"
+    },
+    "qwen32_work_order": {
+      "relative_path": "heldout_full_v1_20261128/qwen32/work_order.json",
+      "sha256": "be0f1ef6c28adfd1d862a87c0aad0633a470b57b2bb4de124c547d652fcedf84"
+    },
+    "qwen8_backend": {
+      "relative_path": "heldout_qwen8_v1_20261128/stage2_backends.py",
+      "sha256": "c2b79cc76c820f85796edb6aa43b769a08495874a630f7e430dc3bda0821c5fe"
+    },
+    "qwen8_freeze": {
+      "relative_path": "heldout_qwen8_v1_20261128/freeze.json",
+      "sha256": "b9b4c765e5274e7e13e2a46fa55b34c6bd4da1c33e0af30738578a586aebd940"
+    },
+    "qwen8_runner": {
+      "relative_path": "heldout_qwen8_v1_20261128/heldout_qwen8_runner.py",
+      "sha256": "63ebbcb36cbe2d6580c929491cfa3ba9f5767eeb6db8f8f3f2fa3c84dadcce33"
+    },
+    "qwen8_settings": {
+      "relative_path": "heldout_qwen8_v1_20261128/qwen8_configuration.json",
+      "sha256": "e3e30e2791f853a0875600abf5912ff766bf2b578cad80e91b63abc30e68a98e"
+    },
+    "qwen8_work_order": {
+      "relative_path": "heldout_qwen8_v1_20261128/work_order.json",
+      "sha256": "3d7ccc8a48872fe5ce1cbffc81e0e38f73d2de7cb91d3baa921fc14ca904f664"
+    }
+  },
+  "version": "five_model_heldout_full_v1_20261128"
+}

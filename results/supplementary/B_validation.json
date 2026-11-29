@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "checks": {
+    "actual_validator_calls": 1104,
+    "normalization_dedup_checks": 1104
+  },
+  "private_records": 48,
+  "public_calendars": 24,
+  "all_private_pair_alphabets_equal": true,
+  "formula_crosscheck": true,
+  "source_hashes_rechecked": 992,
+  "no_model_calls": true
+}

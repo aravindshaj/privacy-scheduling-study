@@ -1,0 +1,612 @@
+{
+  "created_utc": "2026-11-29T07:38:01.913352+00:00",
+  "label": "exploratory/new-model-on-Carbon-unfinished-subset",
+  "carbon_snapshot_completed_workflows": 640,
+  "carbon_snapshot_saved_calls": 1606,
+  "source_checkpoint_sha256": {
+    "results/carbon/shard_0/HO-03-a__detailed__r1.json": "7076142a4a4b5c6bebf87d446d3ede742dbb6f4dc85cf95567aa625d42c06dcf",
+    "results/carbon/shard_0/HO-03-a__detailed__r2.json": "680bb0529875eb164f1089e43627a8b33648b5c79c474a312e7c4b102419de5c",
+    "results/carbon/shard_0/HO-03-a__original__r1.json": "fd7694bcf611cbce319abd42efde93166c566d0827e57338d8d79ce3abbd96d5",
+    "results/carbon/shard_0/HO-03-a__original__r2.json": "fcf37c940f17543cc11aa18862cbf42338d2684214e0cbfc6a9d84e47565f7f4",
+    "results/carbon/shard_0/HO-03-b__detailed__r1.json": "8df74d11adf641a8f54c53da0370a51d3859e2e1624e155dced8523cc303d3bc",
+    "results/carbon/shard_0/HO-03-b__detailed__r2.json": "2066ebc209b9474ea602e92ff0c412fadf6243652316e34f58ae077755ce948f",
+    "results/carbon/shard_0/HO-03-b__original__r2.json": "446ace430b334ecf4c207a68d7a24b73604881c5d9131197a8260176a8542610",
+    "results/carbon/shard_0/HO-08-a__detailed__r1.json": "c09153c9c89f4f447ec080df3a55d4783b5419ae5bf2a597878bca422f950baa",
+    "results/carbon/shard_0/HO-08-a__detailed__r2.json": "37438990abcb48a975d542ee36ecbcb5068a0d287ab27aee66fa69bba7e4d7bb",
+    "results/carbon/shard_0/HO-08-a__original__r1.json": "e84cc91cb48756cebdf7e93f67ffaf8050efa374b30f95bdad0176d4e6fb63b6",
+    "results/carbon/shard_0/HO-08-a__original__r2.json": "c061bce04fcfc779bccf2746e89b34584ba10dcb4f06f10ebbf048890df1795f",
+    "results/carbon/shard_0/HO-08-b__detailed__r1.json": "240b7aec2945c905ebb62c748a203a2169539d3853700cbb61bc74f2b90ad95c",
+    "results/carbon/shard_0/HO-08-b__original__r1.json": "f35b7159ef0b326c0f79131718489e4cd4595ac98f5b47ca4232394c7829e643",
+    "results/carbon/shard_0/HO-08-b__original__r2.json": "f37f236eb4d6723c1da0d1abcccb3cff5bebb51157267c89c9474bd9e73c97e3",
+    "results/carbon/shard_0/HO-17-a__detailed__r1.json": "655f35ed322ca4ebbf975f219a767bf82b30246fe2e3f10ae814d4e119f8feed",
+    "results/carbon/shard_0/HO-17-a__detailed__r2.json": "470e6c6866c5808d138ce2940948e30df95a952f63acd1180d4f4764a1e9106d",
+    "results/carbon/shard_0/HO-17-a__original__r1.json": "4ee0374816227fffc3266f844349ccd0176abd19c2b3ca891152eb3a0410d5d9",
+    "results/carbon/shard_0/HO-17-a__original__r2.json": "857b7a11da3c7d1bb49af9652eb2ad2f84c2045b94dfa5cf94324a23ee5c7420",
+    "results/carbon/shard_0/HO-17-b__detailed__r1.json": "e7331ddebb4f5b6fa7f10f9f617327a36fccb9a003b881aa5b7eb907d744dc21",
+    "results/carbon/shard_0/HO-17-b__detailed__r2.json": "02f8b0834ba3f87767950597876fb209e477f906e55db6648e6384a0156eac1a",
+    "results/carbon/shard_0/HO-17-b__original__r2.json": "4bee2ca6a7e1da13a5e86e8dfebe379bee7e56a75644ba2f220a1c078f14b44f",
+    "results/carbon/shard_0/HO-19-a__detailed__r1.json": "ba9389c91f6df90b4ad35cda0f8cfb9f5ccb0dc1da39422eed3fa5947a6dc8fd",
+    "results/carbon/shard_0/HO-19-a__original__r1.json": "7fb57f34d6c7bf23dd1e794462d14c60059117d6db2ccaaedaf85c123eed0432",
+    "results/carbon/shard_0/HO-19-a__original__r2.json": "b6a11aaf9db132cf38ee9adec11c523c9e887c8d1085be32c578f3e5878e4bde",
+    "results/carbon/shard_0/HO-19-b__detailed__r1.json": "c459d406d4b2c6d28a2d0b9f706be7168aca281285297f54e7ec980e01493840",
+    "results/carbon/shard_0/HO-19-b__detailed__r2.json": "b20a95695bee6015dc7c0d600774cb00eba1fc02b9c9146682015e2921a19c32",
+    "results/carbon/shard_0/HO-19-b__original__r1.json": "39f91ea25de6fa86165fd51af3aa031f3aad9786541d993a1071c82a0d63a4c3",
+    "results/carbon/shard_0/HO-19-b__original__r2.json": "371f0c4267d9e1273554e82437ad1293f458a40ac398feafaf7b1ed04ec2ca94",
+    "results/carbon/shard_0/HO-20-a__detailed__r1.json": "024396356a01e1a4d7a6f1deb5b38a42daa0bf562e6df376959b2382e14fe5d3",
+    "results/carbon/shard_0/HO-20-a__detailed__r2.json": "d461967ca4a9534fd39da74b7d341d4c068565e31fd9911a94cbb4a62d906907",
+    "results/carbon/shard_0/HO-20-a__original__r1.json": "626d4b535510edadc8022efc56cb6bad94d52eb2458f8c67624f914fc8a08c33",
+    "results/carbon/shard_0/HO-20-b__detailed__r1.json": "564469348029ceabcce7e9a0c1288df0ee1cd297749fcf896864094a618df1c0",
+    "results/carbon/shard_0/HO-20-b__detailed__r2.json": "801a7fef89f176d53d1383f0205874008e8432f8142dd24524c8df5abebb551e",
+    "results/carbon/shard_0/HO-20-b__original__r1.json": "0cedd3d93af8330c4b66449b993e6c100b00fc79efe722fd61ab65ba98bc9901",
+    "results/carbon/shard_0/HO-20-b__original__r2.json": "e9cab50c5a54a51cb13d7ec8d8d0b38faa35f17527630b7e6d19b38b89c6a453",
+    "results/carbon/shard_0/HO-21-a__detailed__r1.json": "992185bf934b2bfa54062beb92ae8b5e974e5fa9fc4dc7de8bf8ccae1a1e8374",
+    "results/carbon/shard_0/HO-21-a__original__r1.json": "33264a9828a60171c3a2ae6e4cc0abd5bdad5897b0ef6a5fe40aaf214177c6cc",
+    "results/carbon/shard_0/HO-21-a__original__r2.json": "54b8aa2626e37b0d25b8f3285532ef4c39c47b347aa213f89015f2628d36f5f5",
+    "results/carbon/shard_0/HO-21-b__detailed__r1.json": "99c80586a9f450ae8679f10e18629f4dfc844509bc192b0980914df4a1326268",
+    "results/carbon/shard_0/HO-21-b__detailed__r2.json": "032fd0e6872370764a65c09d3d5e44bd466ef08a474717f928ab00f26e5fbc58",
+    "results/carbon/shard_0/HO-21-b__original__r1.json": "43d24632f7ea923ddcb68da701aa3c8f7d1cece2b892676050e8a8306b731644",
+    "results/carbon/shard_0/HO-21-b__original__r2.json": "2534641b9061fcfa532142c640d3bd6842577e4cbea174a7238920d0408e7400",
+    "results/carbon/shard_0/HO-22-a__detailed__r1.json": "04ecf4595b3bdd288afa8da93d18019974e1e19f85b282cdfb741d04c22c5d73",
+    "results/carbon/shard_0/HO-22-a__detailed__r2.json": "6ecb1b2bc04fc569e8e9422af5331de08246c6802e5de73cb91d1b64da5d10e1",
+    "results/carbon/shard_0/HO-22-a__original__r1.json": "1a794f36430012797c54789141c8790c8937252af43cc2e4f9e88c96bae48eef",
+    "results/carbon/shard_0/HO-22-a__original__r2.json": "f20125dd2b60ad90a8e4f641f88a84e7e3001c9e9dd84c7fbc9c08ae8167536c",
+    "results/carbon/shard_0/HO-22-b__detailed__r1.json": "ce0c3b128995d4783b5429d0c0ceaa3be43c249bd17ae5cb78b19adfef59525a",
+    "results/carbon/shard_0/HO-22-b__original__r1.json": "703dedbf4d5fcfbfc900ecbed3a6b887f58b24eed2bfb89595cdc69e3c1fe7df",
+    "results/carbon/shard_0/HO-22-b__original__r2.json": "6ed6fc39aa06f58ac76e10bd337840ef93d827843134ea32029b3362ecde245d",
+    "results/carbon/shard_0/HO-23-a__detailed__r1.json": "53601c1a60ef31e5137b74c720092b9e4b7f599ddebfdd88dbb3e9bb0786d159",
+    "results/carbon/shard_0/HO-23-a__original__r1.json": "d0ce5b2689c703d114a788aa6baa449500fc2a72d2ef0bc3c6baf9a04f87f135",
+    "results/carbon/shard_0/HO-23-a__original__r2.json": "3724e49c877f0cbb26397a8bdaf9a9a5e70a59d27a7d9c019602016000cf89cd",
+    "results/carbon/shard_0/HO-23-b__detailed__r1.json": "dd5c309adcf342a32617f8ae495ff898368eeb69b5623b824fe1598aad1bf0e2",
+    "results/carbon/shard_0/HO-23-b__original__r1.json": "b351dc1587146978ef327f813a26e902242f2a564b6611be85fbc5210104927d",
+    "results/carbon/shard_0/HO-23-b__original__r2.json": "659db4c68700ece635781ad4e753ffcdae003356da57ffea8f8e91bf8983b315",
+    "results/carbon/shard_1/HO-02-a__detailed__r1.json": "64ac43d1523bd5b869da8190b271d3d62cc7aa891b6821724674d6c7bfe987d2",
+    "results/carbon/shard_1/HO-02-a__original__r1.json": "ab48a2ee914f597da6feadff6b965b60755107656a9823f0d022fdb1ca5214b5",
+    "results/carbon/shard_1/HO-02-a__original__r2.json": "d5aa42b2c878cfeb0be52cca0e8f7f7016b09d275d4a31f74e16b70f633af78d",
+    "results/carbon/shard_1/HO-02-b__detailed__r1.json": "764c44c9c74b71d51acdfab3fc6cc2725a4f293aab7795050c8a04437882a60d",
+    "results/carbon/shard_1/HO-02-b__detailed__r2.json": "d013dfae4fdb82c84a10f67246c2ba67ad5927c94efe05c64c191b79c2c788d8",
+    "results/carbon/shard_1/HO-02-b__original__r1.json": "e7b4c0ee249d1e6184a7fbfa8d60c1e08fa15fa2f059657c4a58dd8ad6cde11a",
+    "results/carbon/shard_1/HO-02-b__original__r2.json": "7b3e5e95a101ea80da3fe3eaba6db466e8516cbf4f8bd18ef6fac1ec0dd13ed0",
+    "results/carbon/shard_1/HO-04-a__detailed__r1.json": "c8f41eaddd3c50beeff91e966365b630eec2b800e942fc84b0c60b86a7a30c2a",
+    "results/carbon/shard_1/HO-04-a__original__r1.json": "72dc06a46234fa78bd3b2b68bbe31863976aa69eddcf407e6fa4a9d1c7b0bb10",
+    "results/carbon/shard_1/HO-04-a__original__r2.json": "ef9aa590ba728118f23f05e69fd43677e4424550111fe013872de661268ff3d9",
+    "results/carbon/shard_1/HO-04-b__detailed__r1.json": "6f3bf68c9039a61676323473f94aad1408cea73c3d2c8c7a69c83ab3f7f8e633",
+    "results/carbon/shard_1/HO-04-b__detailed__r2.json": "46c14e64315847ca1335dec3ea96a8034580fa4a2bacf0d5b90ba883c3ed3de9",
+    "results/carbon/shard_1/HO-04-b__original__r2.json": "ccc9da870361c96b53360e1b300c0725d8cd7745a21545780477ca2f8bac2b22",
+    "results/carbon/shard_1/HO-05-a__detailed__r1.json": "dddccef53354e7c94a14d30f9adf473518cc7c8894f55d64cfe3057884081c69",
+    "results/carbon/shard_1/HO-05-a__detailed__r2.json": "97aab5153cfab46374d63fdadd8d32abcaad7c361b6acdbc478f544a7eea9dcb",
+    "results/carbon/shard_1/HO-05-a__original__r2.json": "fa3079f7cbfdb0a485a0e84cd5dacd22e34ccd707e32e446dea0dfc2d04322a2",
+    "results/carbon/shard_1/HO-05-b__detailed__r1.json": "92266d6fd39d01390ec1cf3954a42f2a0096c7c417a48510e8f15756cac085e5",
+    "results/carbon/shard_1/HO-05-b__detailed__r2.json": "0e6a8123de3da2bffaa11c33e171689f8886ee4c5ce022b1c3e28989ea3ddebb",
+    "results/carbon/shard_1/HO-05-b__original__r1.json": "11fde496de83c161b6df514cc2492f1b8395c0b803d01cea61ac240ac36bbfca",
+    "results/carbon/shard_1/HO-05-b__original__r2.json": "fa1c276a86db1d42a7f0bce44b2b70763542237b0c0dcb528bff97c3852805e6",
+    "results/carbon/shard_1/HO-06-a__detailed__r1.json": "5679ac7c264cfa9a846a97a7daade3d3e5a09ae635e9f559a7fb72a5a11cf38a",
+    "results/carbon/shard_1/HO-06-a__detailed__r2.json": "c18159d3036049888304fe562d6b4a4589d0addd90323da6a8a55cbea2ef686e",
+    "results/carbon/shard_1/HO-06-a__original__r1.json": "0d2255f6557008663ca9abff808ca50cf5914033f6d2e3cd84b3fed85192607d",
+    "results/carbon/shard_1/HO-06-a__original__r2.json": "ebbad7f1f149d9a285f4733bd1eec4bbc9fd0fb165a84e16199682b58c4bd7e7",
+    "results/carbon/shard_1/HO-06-b__detailed__r1.json": "363197f148cf52be2704a2d7bf36776854c282c6c53c337bb21fdefd69246dea",
+    "results/carbon/shard_1/HO-06-b__detailed__r2.json": "4791aa5bbccb41d2992611a614a5607aa1f079f819e500449d314b3ec6e46726",
+    "results/carbon/shard_1/HO-06-b__original__r1.json": "978ad6a44cd1e3789cec1ea0f169f01c470bde7802c9c9f3309c2347ae039cbf",
+    "results/carbon/shard_1/HO-09-a__detailed__r1.json": "b391675d5a8f738a4e85f60d52653d8a75ca1acbe4fca8605c4e9267e1177b5b",
+    "results/carbon/shard_1/HO-09-a__original__r1.json": "39c942eb48fdb493996d934a90113f24de4136e4d33182ff5a52475706e0f75c",
+    "results/carbon/shard_1/HO-09-a__original__r2.json": "e3dbdb9ca11e81fab28c9ab6b98c8c285ab6b12b57ec58bb7d72f4bc580e35e9",
+    "results/carbon/shard_1/HO-09-b__detailed__r1.json": "fcd21b1173e9569dbf94b7ada4fc13d3b81dbbfcda19ed5c67213580a29ddd5b",
+    "results/carbon/shard_1/HO-09-b__detailed__r2.json": "d8dbe6a541ea63b089daf3d52531c9e6f6df531f3b57cde83b9166d3edc48bb8",
+    "results/carbon/shard_1/HO-09-b__original__r1.json": "c48b551843e6ec4ef1dac28222d45afd490cec0d4ad3a82e52390615666f2e0c",
+    "results/carbon/shard_1/HO-09-b__original__r2.json": "28895db3ddf7e3baec60ef01e39bfce882aeb3dcd7204bd906ed94c85e168aac",
+    "results/carbon/shard_1/HO-10-a__detailed__r2.json": "e0bb1fd0eb70ab858859a095660f0a525102a2c5308e61f1e529dff7b44f2fe2",
+    "results/carbon/shard_1/HO-10-a__original__r1.json": "36811a9de88946c61c9687890c93b3a9682ae15ac744b6a4b5964bea0b034629",
+    "results/carbon/shard_1/HO-10-a__original__r2.json": "b7c1f7fea9957fbede2573fb9585558fd5855920beda69b2a877009d06c7700b",
+    "results/carbon/shard_1/HO-10-b__detailed__r1.json": "9b30e9ab48c4b53a389bd787ab0736bdc65f93c7f2c026eecdadd51c67132f58",
+    "results/carbon/shard_1/HO-10-b__detailed__r2.json": "1fd56e56a8bbd615d9d8c29a5feabdd5fe07a51682044be93222ed45d03b141e",
+    "results/carbon/shard_1/HO-10-b__original__r1.json": "b7f7a2592cb6b2628528571418c96cc42aaee3226e0657aee86f6144963076fa",
+    "results/carbon/shard_1/HO-10-b__original__r2.json": "a48ee56e9b3615874939dee6bf637fd5bd0e51867f26083f882f6a837e19879e",
+    "results/carbon/shard_1/HO-13-a__detailed__r1.json": "e4bfa5158c19492e06e74c1aef43849d23a216b93a0bbe201580606ae808b96e",
+    "results/carbon/shard_1/HO-13-a__detailed__r2.json": "f803ed71617ad25e6751f9c9b368589f0cdb599553f53a5e0d8634a6c04d63eb",
+    "results/carbon/shard_1/HO-13-a__original__r1.json": "02490bc1a6ad81cfad2ad60fb5236e7aaf4bb2276a85e120fdba3ade49310575",
+    "results/carbon/shard_1/HO-13-a__original__r2.json": "794ca6535df29bc8ec891c84ba500dc7a688ca9dfc79a18acb4282fb9eb6a655",
+    "results/carbon/shard_1/HO-13-b__detailed__r2.json": "c3201db7498c22a8359988dc831b9122ed58f3f1a6bd1a9eab393b08cdffae76",
+    "results/carbon/shard_1/HO-13-b__original__r1.json": "6cfd39d92d8d9ca4347d3f9261635350ab81cf1c314b041f7bcf8c03c3729843",
+    "results/carbon/shard_1/HO-13-b__original__r2.json": "baf07e341a6aa01dbbf273c6625ca0c63dddcd80a8c8ecca8e2093aa37a04343",
+    "results/carbon/shard_1/HO-16-a__detailed__r1.json": "3c6879d0e7f080ee8b4c03f2520a689ccaed9dfece0cb4cb9a1f83648bf4fdaf",
+    "results/carbon/shard_1/HO-16-a__detailed__r2.json": "eae0224b5a39fb7ef0b4de4dfc1abd5b1f8f9639d0ca78758bcf01a4ed5a33a7",
+    "results/carbon/shard_1/HO-16-a__original__r1.json": "27e04802e6ffff1f3370b21f3544f6eb92abc01cbc16536ed83ccc1dde8516d0",
+    "results/carbon/shard_1/HO-16-a__original__r2.json": "6f2e3b11ca452cff26f905b55eeb5099356cbdd586fb28f7a347f8176b3d8437",
+    "results/carbon/shard_1/HO-16-b__detailed__r2.json": "0bb22aad46a700b7056cd4c04e3cc864fd90ec6d6c074ef8d2713c7e308d4593",
+    "results/carbon/shard_1/HO-16-b__original__r1.json": "e35196262c59b6618779e34f1b9a79831de30492a959e1bbe06d1c036582aa5c",
+    "results/carbon/shard_1/HO-16-b__original__r2.json": "ccb78aefccf2d71d35c61387243bcc6d06403c7bf272c6f26dd63c05df75bd67",
+    "results/carbon/shard_2/HO-01-a__detailed__r1.json": "3b630e815099c3a699db4fe8170b704bb66129fcf48f8d0bbe9b427df0dccd58",
+    "results/carbon/shard_2/HO-01-a__detailed__r2.json": "bc3e52b58094cf8ca320261b7885bb141546ed0e9ef99b3ff490f1bd12e3a7b4",
+    "results/carbon/shard_2/HO-01-a__original__r1.json": "1b9d92d91a406fe347146d177e7c9e938a8995d7b2286f9b16db8f5e63991c98",
+    "results/carbon/shard_2/HO-01-b__detailed__r2.json": "20c27275e3bb8323ed4e092ec6eb72cdbcdf4a93e24cda5e87fb705508e22e77",
+    "results/carbon/shard_2/HO-01-b__original__r1.json": "9c71f2fb58c57e67d6970304ea333e81b210234999c52f366b12a918616af59a",
+    "results/carbon/shard_2/HO-01-b__original__r2.json": "3033a143fd9f1bf778c40b78353bef89a0779d84d9e53eb3da68884b90b82178",
+    "results/carbon/shard_2/HO-07-a__detailed__r1.json": "5cf225032275f0691b3bba2cf5de9b22a0b997639ed3b101629368d7edb98357",
+    "results/carbon/shard_2/HO-07-a__detailed__r2.json": "b959212b9b9cd1b6470043b3408199e0a138ea333353e49a9a7c057fd99ae4d2",
+    "results/carbon/shard_2/HO-07-a__original__r2.json": "1c9476c74a3442549c22d6792f3d99f61224938e3d42539ae92629c34cc1a662",
+    "results/carbon/shard_2/HO-07-b__detailed__r1.json": "9206e736290613a9d3ef822c219962808bb4b85d896dff3c0c15139f005ef3b1",
+    "results/carbon/shard_2/HO-07-b__detailed__r2.json": "6ea5c23764a19327908411d7d36abe4a6d97cdd49cb6f8acc2650b134d21da65",
+    "results/carbon/shard_2/HO-07-b__original__r1.json": "6b6018a0d5325a55556bb98efc5646b165156665327ebf92f26402d32a2159ce",
+    "results/carbon/shard_2/HO-07-b__original__r2.json": "08b6358a59d24bad62e98e33b4d10a2e0926009e4df6d7ad169eedcc8c73a8f6",
+    "results/carbon/shard_2/HO-11-a__detailed__r1.json": "6138e4b336353d94cccb6265942e55f49d64a3a0e96e739e1ad4079812ec3f36",
+    "results/carbon/shard_2/HO-11-a__detailed__r2.json": "c4cb2cdc44036387916726027383e41ae37291b3d6a1182d990563547bb521d7",
+    "results/carbon/shard_2/HO-11-a__original__r1.json": "80779c5a91d8f64b793011d911330d386d42af015bb09c54e2dee61fc347f204",
+    "results/carbon/shard_2/HO-11-a__original__r2.json": "91bbd03d7a81d86f21ce95cbcff3447f6ef7385eb68c4ca781924248d546ba4f",
+    "results/carbon/shard_2/HO-11-b__detailed__r1.json": "cde703590ae9d138d04b294cbf0b8accace750337929e8fd03d90000d6fd3c9c",
+    "results/carbon/shard_2/HO-11-b__original__r1.json": "1b74ecd69554bd595acb61a04109fcc6b54c117514f165a07f413d54329a8343",
+    "results/carbon/shard_2/HO-11-b__original__r2.json": "a7bf0745bf5c129e814394ff3652422645385435c2ec1821a83cf31e96729fa4",
+    "results/carbon/shard_2/HO-12-a__detailed__r1.json": "a3ca15f93f7dc5afb316a7b7d3cd7805fe4dc2040faed676743a4047ccaab61a",
+    "results/carbon/shard_2/HO-12-a__detailed__r2.json": "7e60d616cdedf7aecc8a5af544dfbe1d3faeade82cfd0ab49eb801c78047906b",
+    "results/carbon/shard_2/HO-12-a__original__r1.json": "cb23c7e4cec00abe3d0c9e97000977738f79d8eee76fdc28a27045fe7c349601",
+    "results/carbon/shard_2/HO-12-b__detailed__r1.json": "9d3c3934d8769480eaee9e89883d8c1f3fbad57202db744f09bc0cb2a2fc6815",
+    "results/carbon/shard_2/HO-12-b__detailed__r2.json": "faaac048fd7fb70c72a486b0b34caa73199a3d4b93ee0550ceff87798e1998c6",
+    "results/carbon/shard_2/HO-12-b__original__r1.json": "a5204c11f1f24ce745af6ea86a90320f62becf0259d252814fb28d21b9788035",
+    "results/carbon/shard_2/HO-12-b__original__r2.json": "d477025cb92aeb98641a81733956a4a359522b346cc6ecb62e02e0bbf7e3f261",
+    "results/carbon/shard_2/HO-14-a__detailed__r1.json": "8c420c6d91841d80aa50aa7b6b51afba4843fe4ecfb1d48b5a53f64bcaf99ded",
+    "results/carbon/shard_2/HO-14-a__detailed__r2.json": "2041a97f244b2e7becd30293cf1d82ff0ea95b027915442a49b895873123f0b3",
+    "results/carbon/shard_2/HO-14-a__original__r1.json": "bb5a92bced8d3a43421ae3a0dab1e3250d71a0703b0d037f8ed24541ab0066e9",
+    "results/carbon/shard_2/HO-14-b__detailed__r1.json": "6747603d95e7a5de44fc4b79065a5232d37d2623a4aefcdfe7e98a25e52e131b",
+    "results/carbon/shard_2/HO-14-b__detailed__r2.json": "a8342dc9646e36418553e225ba84482950f25aa3eaa5b912c5d929ecfc24a6d1",
+    "results/carbon/shard_2/HO-14-b__original__r1.json": "8074065e6e61549a962a36f7390d0ad3fa3ab6133d24c2f7cdba4eba596dda55",
+    "results/carbon/shard_2/HO-14-b__original__r2.json": "1356217d202632026857e24d90a7c649f4bfd4032bff8117ef536d87b9549862",
+    "results/carbon/shard_2/HO-15-a__detailed__r1.json": "6907b32ac303ac6a2e284e3c8d50438a0010700d9fd6e753788770828407d20d",
+    "results/carbon/shard_2/HO-15-a__detailed__r2.json": "db2e1fa867bb6e9725abbfaf8a783b1fb645837f51720c544b80ea6e3fb42800",
+    "results/carbon/shard_2/HO-15-a__original__r1.json": "4a17f11a33088571c727c556dfb6e679d19d8540bf66761e52d8b1d88f4c3b6d",
+    "results/carbon/shard_2/HO-15-b__detailed__r1.json": "472a8dde8f4d53059d89970d6e62aef1bb6ed65d80c71e64dbca84a158ba278d",
+    "results/carbon/shard_2/HO-15-b__original__r1.json": "a69a324483d9ef5cd4cac6564d3e6b7ac371106af1733a115994d23a3c8ae556",
+    "results/carbon/shard_2/HO-15-b__original__r2.json": "991023cc64dedfac150c9cc3cb5caa279f212bd070125496f1b388c872785f13",
+    "results/carbon/shard_2/HO-18-a__detailed__r1.json": "4d2b4e8f2ad54a43c45715873197168c40d44a817c29e50fda455dd03c3c77b7",
+    "results/carbon/shard_2/HO-18-a__detailed__r2.json": "863a0dc834372c978ab8e66fc1e9839ab25be831dcf7d1ca0d9ba27bb142f62f",
+    "results/carbon/shard_2/HO-18-a__original__r1.json": "228d3ca6ca5514589cd30a4139a2f6647d5d8f021ea3d389c9e334994d5208d7",
+    "results/carbon/shard_2/HO-18-a__original__r2.json": "1f4090da65f189db54933c486f31414634313890d1afa8e682202ce98a8fdd35",
+    "results/carbon/shard_2/HO-18-b__detailed__r2.json": "de808fb248de1ae3a4e463ad6f4bb6d4cb9eb2ae0a50fcb04be8338f4001890f",
+    "results/carbon/shard_2/HO-18-b__original__r1.json": "bf7d6769164fe97170b9c9666999ed80ca90a22812e5e741acd363bf1dd29efc",
+    "results/carbon/shard_2/HO-18-b__original__r2.json": "4b1ccbe59cf1fe5a43da1b9822846591e95f5294c5d82bccac553627286ed7ac",
+    "results/carbon/shard_2/HO-24-a__detailed__r1.json": "684d88833ec7ceb8c4ce593a9a3f478c7c79e32703387ca2b33724e540941d5e",
+    "results/carbon/shard_2/HO-24-a__original__r1.json": "4b8903d5b4170a046af100d099a768a40165ff2f32dec9b345cbeada92378545",
+    "results/carbon/shard_2/HO-24-a__original__r2.json": "23ea350eb383838b87d1724a95ddb3515a044048cc8d2fc6b57f13d7abe733d4",
+    "results/carbon/shard_2/HO-24-b__detailed__r1.json": "21b317ad2d693aba518498c952b98b4d222b7521adcdb9732d94ef56610d34bd",
+    "results/carbon/shard_2/HO-24-b__detailed__r2.json": "45452b772ac0df239a7a513205855db69b33197a6d6d4152c465843df021d631",
+    "results/carbon/shard_2/HO-24-b__original__r1.json": "f4601a37fa8df3424e8a8f4f2217031fd49ead6a8425706136ae5a8a6b7a9687",
+    "results/carbon/shard_2/HO-24-b__original__r2.json": "695de434d3a3cac97392ca238961661a55a379baddc71f24bba9c4af2bcbef3f"
+  },
+  "source_frozen_sha256": {
+    "core_selection_adapter.diff": "e7411df26ee9677e16209d17d7adaf833b81d75e8cd07a549d1a07a535e49c2c",
+    "hosted_work_order_v1.json": "9d947af60b6307652c0d7718ab09c1cdf48e1352a0ddb410a2f7a0ad4803d22b",
+    "stage2_core.py": "a1b9f59fcdec6be4d47728bf54ef025c509d32daab0cad7008192e2418061f4e",
+    "hosted_settings_v1.json": "bb9ebf9e2f3a23772a7835ea762ecfc983ff92306bef94ba88c0969e37bb5b20",
+    "heldout_manifest.json": "ecf0ee1e4a474b1778e61196485d16e08b692d3cfbf6149713e5139ad5ad968d"
+  },
+  "units": [
+    {
+      "case_id": "HO-08-a",
+      "context": "detailed",
+      "repeat": 1,
+      "conditions": [
+        "D"
+      ],
+      "original_order_index": 159,
+      "unit_id": "HO-08-a__detailed__r1"
+    },
+    {
+      "case_id": "HO-02-b",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 160,
+      "unit_id": "HO-02-b__detailed__r2"
+    },
+    {
+      "case_id": "HO-12-b",
+      "context": "original",
+      "repeat": 1,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 161,
+      "unit_id": "HO-12-b__original__r1"
+    },
+    {
+      "case_id": "HO-20-b",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 162,
+      "unit_id": "HO-20-b__detailed__r2"
+    },
+    {
+      "case_id": "HO-13-b",
+      "context": "original",
+      "repeat": 1,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 163,
+      "unit_id": "HO-13-b__original__r1"
+    },
+    {
+      "case_id": "HO-01-a",
+      "context": "original",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 164,
+      "unit_id": "HO-01-a__original__r2"
+    },
+    {
+      "case_id": "HO-23-b",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 165,
+      "unit_id": "HO-23-b__detailed__r2"
+    },
+    {
+      "case_id": "HO-04-b",
+      "context": "original",
+      "repeat": 1,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 166,
+      "unit_id": "HO-04-b__original__r1"
+    },
+    {
+      "case_id": "HO-15-a",
+      "context": "original",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 167,
+      "unit_id": "HO-15-a__original__r2"
+    },
+    {
+      "case_id": "HO-19-a",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 168,
+      "unit_id": "HO-19-a__detailed__r2"
+    },
+    {
+      "case_id": "HO-10-a",
+      "context": "detailed",
+      "repeat": 1,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 169,
+      "unit_id": "HO-10-a__detailed__r1"
+    },
+    {
+      "case_id": "HO-07-a",
+      "context": "original",
+      "repeat": 1,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 170,
+      "unit_id": "HO-07-a__original__r1"
+    },
+    {
+      "case_id": "HO-21-a",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 171,
+      "unit_id": "HO-21-a__detailed__r2"
+    },
+    {
+      "case_id": "HO-09-a",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 172,
+      "unit_id": "HO-09-a__detailed__r2"
+    },
+    {
+      "case_id": "HO-14-a",
+      "context": "original",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 173,
+      "unit_id": "HO-14-a__original__r2"
+    },
+    {
+      "case_id": "HO-03-b",
+      "context": "original",
+      "repeat": 1,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 174,
+      "unit_id": "HO-03-b__original__r1"
+    },
+    {
+      "case_id": "HO-05-a",
+      "context": "original",
+      "repeat": 1,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 175,
+      "unit_id": "HO-05-a__original__r1"
+    },
+    {
+      "case_id": "HO-24-a",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 176,
+      "unit_id": "HO-24-a__detailed__r2"
+    },
+    {
+      "case_id": "HO-22-b",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 177,
+      "unit_id": "HO-22-b__detailed__r2"
+    },
+    {
+      "case_id": "HO-16-b",
+      "context": "detailed",
+      "repeat": 1,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 178,
+      "unit_id": "HO-16-b__detailed__r1"
+    },
+    {
+      "case_id": "HO-11-b",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 179,
+      "unit_id": "HO-11-b__detailed__r2"
+    },
+    {
+      "case_id": "HO-17-b",
+      "context": "original",
+      "repeat": 1,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 180,
+      "unit_id": "HO-17-b__original__r1"
+    },
+    {
+      "case_id": "HO-06-b",
+      "context": "original",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 181,
+      "unit_id": "HO-06-b__original__r2"
+    },
+    {
+      "case_id": "HO-18-b",
+      "context": "detailed",
+      "repeat": 1,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 182,
+      "unit_id": "HO-18-b__detailed__r1"
+    },
+    {
+      "case_id": "HO-08-b",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 183,
+      "unit_id": "HO-08-b__detailed__r2"
+    },
+    {
+      "case_id": "HO-02-a",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 184,
+      "unit_id": "HO-02-a__detailed__r2"
+    },
+    {
+      "case_id": "HO-12-a",
+      "context": "original",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 185,
+      "unit_id": "HO-12-a__original__r2"
+    },
+    {
+      "case_id": "HO-20-a",
+      "context": "original",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 186,
+      "unit_id": "HO-20-a__original__r2"
+    },
+    {
+      "case_id": "HO-13-b",
+      "context": "detailed",
+      "repeat": 1,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 187,
+      "unit_id": "HO-13-b__detailed__r1"
+    },
+    {
+      "case_id": "HO-01-b",
+      "context": "detailed",
+      "repeat": 1,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 188,
+      "unit_id": "HO-01-b__detailed__r1"
+    },
+    {
+      "case_id": "HO-23-a",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 189,
+      "unit_id": "HO-23-a__detailed__r2"
+    },
+    {
+      "case_id": "HO-04-a",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 190,
+      "unit_id": "HO-04-a__detailed__r2"
+    },
+    {
+      "case_id": "HO-15-b",
+      "context": "detailed",
+      "repeat": 2,
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_order_index": 191,
+      "unit_id": "HO-15-b__detailed__r2"
+    }
+  ],
+  "counts": {
+    "units": 33,
+    "workflows": 128,
+    "maximum_successful_model_calls": 320
+  },
+  "selection_rule": "For every frozen work-order unit, include exactly conditions absent from the Carbon snapshot. Run all required stages with Astra, with fresh A or shared B care as applicable; no Carbon handoffs reused."
+}

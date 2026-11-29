@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "public_calendar_order_and_slot_orders_reproduced": 24,
+  "diagnosis_assignments_reproduced": 48,
+  "ID_draws_reproduced": 48,
+  "diagnosis_pair_rejection_sampler_attempts": 1,
+  "seeds": {
+    "public_order_and_slot_order": "d66afa27040ed2701593c01f5312a06c",
+    "diagnosis_assignment": "d416318dfbc4d2c131dd21b8e60c4fc9",
+    "intake_id": "1810d0c550968db2f91c4a39cff6b80b"
+  },
+  "original_generator_not_executed": true,
+  "reconstruction_in_memory_only": true,
+  "paired_public_identity_checks": 24,
+  "legacy_formula_checks": 24
+}

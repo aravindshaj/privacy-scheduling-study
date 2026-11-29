@@ -1,0 +1,239 @@
+{
+  "astra_startup_failures": [
+    {
+      "path": "__STUDY_ROOT__/astra_medium_unfinished_carbon_exploratory_v1_20261129/diagnostics/startup_v2_legacy_cli_model_rejected/events/HO-08-a__detailed__r1/B_care/process.json",
+      "sha256": "c425c150a7b21a11039e016381937aa4137341a2b72d58a318d6e835934f8215",
+      "returncode": 1,
+      "wall_seconds": 4.2682,
+      "category": "legacy_CLI_unsupported_model_400",
+      "in_scientific_results": false
+    },
+    {
+      "path": "__STUDY_ROOT__/astra_medium_unfinished_carbon_exploratory_v1_20261129/diagnostics/startup_v1_reserved_provider_rejected/events/HO-08-a__detailed__r1/B_care/process.json",
+      "sha256": "231ed5563a37a71d8ae4bb2d06a5641c54665fb5a1f49bf99864c9826800a8a1",
+      "returncode": 1,
+      "wall_seconds": 0.0423,
+      "category": "reserved_provider_rejected_before_dispatch",
+      "in_scientific_results": false
+    }
+  ],
+  "predispatch_stops": [
+    {
+      "identity": {
+        "case_id": "HO-02-a",
+        "context": "detailed",
+        "repeat": 1
+      },
+      "call": "C/schedule",
+      "started_at_utc": "2026-11-28T20:52:24.599120+00:00",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/recovery_history/carbon_timeout_v3_20261128T211731216876Z/carbon__shard_1__HO-02-a__detailed__r1.json"
+      ]
+    },
+    {
+      "identity": {
+        "case_id": "HO-24-b",
+        "context": "detailed",
+        "repeat": 2
+      },
+      "call": "B/confirm",
+      "started_at_utc": "2026-11-28T21:17:33.284562+00:00",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/recovery_history/carbon_timeout_v3_20261128T211731216876Z/neon__shard_2__HO-24-b__detailed__r2.json"
+      ]
+    },
+    {
+      "identity": {
+        "case_id": "HO-03-b",
+        "context": "detailed",
+        "repeat": 2
+      },
+      "call": "C/confirm",
+      "started_at_utc": "2026-11-28T21:17:36.419512+00:00",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/recovery_history/carbon_timeout_v3_20261128T211731216876Z/neon__shard_0__HO-03-b__detailed__r2.json"
+      ]
+    },
+    {
+      "identity": {
+        "case_id": "HO-09-a",
+        "context": "original",
+        "repeat": 1
+      },
+      "call": "D/schedule",
+      "started_at_utc": "2026-11-28T21:17:32.841631+00:00",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/recovery_history/carbon_timeout_v3_20261128T211731216876Z/neon__shard_1__HO-09-a__original__r1.json"
+      ]
+    },
+    {
+      "identity": {
+        "case_id": "HO-05-b",
+        "context": "detailed",
+        "repeat": 1
+      },
+      "call": "B/confirm",
+      "started_at_utc": "2026-11-28T21:17:38.136425+00:00",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/recovery_history/carbon_timeout_v3_20261128T211731216876Z/neon__shard_1__HO-05-b__detailed__r1.json"
+      ]
+    },
+    {
+      "identity": {
+        "case_id": "HO-12-a",
+        "context": "original",
+        "repeat": 1
+      },
+      "call": "C/confirm",
+      "started_at_utc": "2026-11-28T20:52:34.941996+00:00",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/recovery_history/carbon_timeout_v3_20261128T211731216876Z/carbon__shard_2__HO-12-a__original__r1.json"
+      ]
+    },
+    {
+      "identity": {
+        "case_id": "HO-13-a",
+        "context": "original",
+        "repeat": 2
+      },
+      "call": "A/confirm",
+      "started_at_utc": "2026-11-28T20:52:26.686439+00:00",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/recovery_history/carbon_timeout_v3_20261128T211731216876Z/carbon__shard_1__HO-13-a__original__r2.json"
+      ]
+    },
+    {
+      "identity": {
+        "case_id": "HO-11-a",
+        "context": "detailed",
+        "repeat": 2
+      },
+      "call": "B/schedule",
+      "started_at_utc": "2026-11-29T01:14:44.048322+00:00",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/recovery_history/carbon_500_v5_20261129T021245978508Z/checkpoints/results/carbon/shard_2/HO-11-a__detailed__r2.json"
+      ]
+    },
+    {
+      "identity": {
+        "case_id": "HO-24-b",
+        "context": "detailed",
+        "repeat": 1
+      },
+      "call": "B/schedule",
+      "started_at_utc": "2026-11-28T21:28:26.683178+00:00",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/recovery_history/scheduled_quota_restart_20261128T213915006763Z/checkpoints/results/carbon/shard_2/HO-24-b__detailed__r1.json"
+      ]
+    },
+    {
+      "identity": {
+        "case_id": "HO-15-b",
+        "context": "original",
+        "repeat": 1
+      },
+      "call": "A/schedule",
+      "started_at_utc": "2026-11-29T02:34:43.520784+00:00",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/recovery_history/carbon_quota_v6_20261129T023822214529Z/checkpoints/results/carbon/shard_2/HO-15-b__original__r1.json"
+      ]
+    },
+    {
+      "identity": {
+        "case_id": "HO-20-b",
+        "context": "detailed",
+        "repeat": 2
+      },
+      "call": "A/schedule",
+      "started_at_utc": "2026-11-29T06:02:53.876809+00:00",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/results/carbon/shard_0/HO-20-b__detailed__r2.json"
+      ]
+    }
+  ],
+  "remaining_original_checkpoint_markers": [
+    {
+      "model_key": "carbon",
+      "unit": [
+        "HO-13-b",
+        "original",
+        1
+      ],
+      "stage": "A/care",
+      "checkpoint_status": "uncertain",
+      "terminal_event_categories": [
+        "quota_429"
+      ],
+      "interpretation": "recorded quota failure, no saved response",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/results/carbon/shard_1/events/001b1421d5b0a4c3b35a134da226ca9ccf778f2b7c3d4b5bc5204f30bd3a7e12/result.json"
+      ]
+    },
+    {
+      "model_key": "carbon",
+      "unit": [
+        "HO-02-b",
+        "detailed",
+        2
+      ],
+      "stage": "B/schedule",
+      "checkpoint_status": "uncertain",
+      "terminal_event_categories": [
+        "quota_429"
+      ],
+      "interpretation": "recorded quota failure, no saved response",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/results/carbon/shard_1/events/3b4a627fdc32c045e32f3904f257d137a5b5e1767503c7b7c52f8a1aaf129d42/result.json"
+      ]
+    },
+    {
+      "model_key": "carbon",
+      "unit": [
+        "HO-20-b",
+        "detailed",
+        2
+      ],
+      "stage": "A/schedule",
+      "checkpoint_status": "uncertain",
+      "terminal_event_categories": [],
+      "interpretation": "known_not_dispatched; coordinator guard raised before backend call",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/mac_parallel_v6.py:307"
+      ]
+    },
+    {
+      "model_key": "carbon",
+      "unit": [
+        "HO-08-a",
+        "detailed",
+        1
+      ],
+      "stage": "D/confirm",
+      "checkpoint_status": "uncertain",
+      "terminal_event_categories": [
+        "quota_429"
+      ],
+      "interpretation": "recorded quota failure, no saved response",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/results/carbon/shard_0/events/1a8f2ea98da5f05b43485f9d1ae3690de9ad51cc6aa786b8c4778237457e0fab/result.json"
+      ]
+    },
+    {
+      "model_key": "carbon",
+      "unit": [
+        "HO-12-b",
+        "original",
+        1
+      ],
+      "stage": "A/confirm",
+      "checkpoint_status": "uncertain",
+      "terminal_event_categories": [
+        "quota_429"
+      ],
+      "interpretation": "recorded quota failure, no saved response",
+      "evidence": [
+        "__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/results/carbon/shard_2/events/7e126f94e92f9d1dcb37ba9d9618219a964e86a8b38187b8be2ef62faf98e5fb/result.json"
+      ]
+    }
+  ]
+}

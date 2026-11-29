@@ -1,0 +1,44 @@
+[
+  {
+    "event": "human_wave_lock",
+    "wave": "completed-three-models-v1",
+    "UTC": "2026-11-28T20:18:46.312Z",
+    "n": 120
+  },
+  {
+    "event": "human_wave_lock",
+    "wave": "carbon-partial-neon-complete-wave2-v1",
+    "UTC": "2026-11-29T08:44:34.395Z",
+    "n": 80
+  },
+  {
+    "event": "AI_comparison_reveal",
+    "wave": "completed-three-models-v1",
+    "UTC": "2026-11-28T20:19:03.195Z"
+  },
+  {
+    "event": "challenge_lock",
+    "UTC": "2026-11-29T09:21:55.123Z",
+    "n": 30
+  },
+  {
+    "event": "challenge_author_reveal",
+    "UTC": "2026-11-29T09:21:59.156Z"
+  },
+  {
+    "event": "fresh_AI_review_manifest",
+    "UTC": "2026-11-29T09:26:43.132305+00:00",
+    "n": 110
+  },
+  {
+    "event": "adjudication_export",
+    "UTC": "2026-11-29T09:49:38.195Z",
+    "n": 13
+  },
+  {
+    "event": "explicit_human_correction_recorded",
+    "UTC": "2026-11-29T11:29:12.681440+00:00",
+    "n": 1,
+    "review_id": "CHAL-0B386FDD31"
+  }
+]

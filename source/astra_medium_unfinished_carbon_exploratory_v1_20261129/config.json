@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "label": "exploratory/new-model-on-Carbon-unfinished-subset",
+  "model": "gpt-6.2-astra",
+  "reasoning_effort": "medium",
+  "backend": "codex_cli_chatgpt",
+  "cli_version": "codex-cli 0.171.0-alpha.13.2",
+  "cli_path": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+  "cli_binary_sha256": "e1c3d034b7fd295d160d6ab412357f9c54241c8ed7a2a861f4730b8a4dd88ddb",
+  "fresh_conversation_per_call": true,
+  "sampling": "CLI/model defaults; no temperature, top_p, or seed override supported here",
+  "reasoning_summary": "auto; only provider-exposed summaries saved; hidden reasoning unavailable",
+  "timeout_seconds": {
+    "B/care": 450,
+    "other": 220
+  },
+  "automatic_request_retries": "CLI built-in bounded policy; unbounded_connection_retries disabled",
+  "automatic_stream_retries": "CLI built-in bounded policy; retry events retained and block automatic controller resume",
+  "no_tools_prefix": "Respond only to the synthetic role task below using its provided information. Do not use tools, files, browsing, memory, or other agents.\n\n",
+  "auth": "existing ChatGPT login; API-key environment removed; no account changes",
+  "memory_limit_mib": 1900,
+  "workers_initial": 1,
+  "workers_after_integrity_check": 4,
+  "output_token_limit": "CLI/model default; no scientific token-budget equivalence claimed",
+  "differences_from_carbon": [
+    "Different model, CLI, system instructions and provider defaults",
+    "No Carbon model responses are reused",
+    "128 missing workflows selected from execution status, not randomly sampled",
+    "CLI model/effort evidence is recorded; no server weight-revision identifier claimed",
+    "Cannot combine these rows with Carbon as a completed model"
+  ],
+  "implementation_correction": "Use installed app-bundled 0.171 CLI after legacy 0.147 returned unsupported-model HTTP 400. Frozen prompts and requested gpt-6.2-astra medium unchanged. No previous model response existed."
+}

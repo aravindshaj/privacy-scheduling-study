@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "counts": {
+    "scheduled_C": 992,
+    "completed_C": 960,
+    "missing_C": 32,
+    "assessable_C_handoffs": 959,
+    "information_losing_accepted_C": 38,
+    "information_loss_but_task_success": 2,
+    "task_failures_fully_decomposed": 41,
+    "assessable_C_D_pairs": 958,
+    "identical_C_D_normalized_lists": 958,
+    "C_D_different_messages": 170,
+    "extra_noncutoff_patient_time_pairs": 9,
+    "public_calendars_channel_enumerated": 24,
+    "private_records_channel_enumerated": 48,
+    "all_normalized_message_rows": 1104,
+    "min_N": 4,
+    "max_N": 32,
+    "N_zero": 0,
+    "corrected_public_pairs_identical": 24
+  },
+  "main_analysis_reconciliation": "All completed C task/sufficiency values match the previously validated main analysis.",
+  "input_files_hash_verified": 992,
+  "original_files_changed": [],
+  "model_calls_made": 0,
+  "statistical_scope": "Descriptive diagnostics and finite alphabet enumeration; no independent-workflow hypothesis tests."
+}

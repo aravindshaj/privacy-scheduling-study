@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "public_repository": "aravindshaj/privacy-scheduling-study",
+  "visibility_requested": "public",
+  "snapshot_evidence_files": 10612,
+  "offline_reproduction_seconds": 41.658,
+  "identical_result_tables": 19,
+  "identical_table_rows": 5528,
+  "saved_successful_calls_preserved": 9558,
+  "scientific_call_fields_preserved": 97460,
+  "review_message_hashes_verified": 230,
+  "review_agreement_rows_verified": 92,
+  "review_confusion_cells_verified": 828,
+  "identical_reproduced_PNGs": 7,
+  "model_calls_during_preparation": 0,
+  "original_artifacts_modified": false,
+  "privacy_transformations": "Account paths, private hosts/IPs, project identifiers, authentication fields and conversation IDs redacted/pseudonymized in release copies.",
+  "limitations": [
+    "Carbon remains incomplete; Astra separate.",
+    "No server billing or hidden hosted model revision verification.",
+    "Historical source audit scripts may need omitted private archive context; use portable analysis entry points.",
+    "No final course paper or open-source licence supplied."
+  ]
+}

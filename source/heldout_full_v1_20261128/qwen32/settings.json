@@ -1,0 +1,29 @@
+{
+  "backend": "local_transformers",
+  "chat_template_enable_thinking": true,
+  "conversations": "fresh per model call",
+  "do_sample": true,
+  "heldout_bank_sha256": "ecf0ee1e4a474b1778e61196485d16e08b692d3cfbf6149713e5139ad5ad968d",
+  "label": "held-out/full",
+  "max_new_tokens": 8192,
+  "min_p": 0.0,
+  "model": "Qwen/Qwen3-32B",
+  "model_path": "__REMOTE_HOME__/models/Qwen3-32B",
+  "precision": "bfloat16",
+  "python_env": "__REMOTE_HOME__/anaconda3/envs/dllm/bin/python",
+  "reasoning": "Saved separately; only final text forwarded",
+  "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "seed": 17,
+  "seed_assignment": "Fixed seed 17 per model call, as in completed Qwen3-32B pilot; disjoint call IDs include held-out bank hash and unit identity.",
+  "source_sha256": {
+    "stage2_backends.py": "9d1ed5539dd8274daa9b87bec5877727072de9c7544fc023d3aee26576bb9a03",
+    "stage2_core.py": "a1b9f59fcdec6be4d47728bf54ef025c509d32daab0cad7008192e2418061f4e",
+    "stage2_runner.py": "7c3cd919a33458e274592e150e976a372e7b22f281c9e75637cbdbc26dc07836"
+  },
+  "temperature": 0.6,
+  "thinking_enabled": true,
+  "top_k": 20,
+  "top_p": 0.95,
+  "version": "qwen32-heldout-settings-v1",
+  "work_order_sha256": "be0f1ef6c28adfd1d862a87c0aad0633a470b57b2bb4de124c547d652fcedf84"
+}

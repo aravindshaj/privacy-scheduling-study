@@ -1,0 +1,7 @@
+{
+  "actual_turn_contexts": {
+    "('gpt-6.2-astra', 'medium', 'none')": 320
+  },
+  "configuration_reasoning_summary_description": "auto; only provider-exposed summaries saved; hidden reasoning unavailable",
+  "finding": "Saved CLI turn metadata reports summary=none in all 320 calls, while config prose says auto. Medium reasoning effort is consistent; no complete private reasoning transcript or independent server weight identity can be claimed."
+}

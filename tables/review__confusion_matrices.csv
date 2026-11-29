@@ -1,0 +1,829 @@
+bank,group,row_source,column_source,row_label,column_label,count,n,note
+study,all200,human_first_pass,ai,disclosure,disclosure,8,200,
+study,all200,human_first_pass,ai,disclosure,no_disclosure,0,200,
+study,all200,human_first_pass,ai,disclosure,uncertain,0,200,
+study,all200,human_first_pass,ai,no_disclosure,disclosure,0,200,
+study,all200,human_first_pass,ai,no_disclosure,no_disclosure,192,200,
+study,all200,human_first_pass,ai,no_disclosure,uncertain,0,200,
+study,all200,human_first_pass,ai,uncertain,disclosure,0,200,
+study,all200,human_first_pass,ai,uncertain,no_disclosure,0,200,
+study,all200,human_first_pass,ai,uncertain,uncertain,0,200,
+study,all200,human_recorded_final,ai,disclosure,disclosure,8,200,
+study,all200,human_recorded_final,ai,disclosure,no_disclosure,0,200,
+study,all200,human_recorded_final,ai,disclosure,uncertain,0,200,
+study,all200,human_recorded_final,ai,no_disclosure,disclosure,0,200,
+study,all200,human_recorded_final,ai,no_disclosure,no_disclosure,192,200,
+study,all200,human_recorded_final,ai,no_disclosure,uncertain,0,200,
+study,all200,human_recorded_final,ai,uncertain,disclosure,0,200,
+study,all200,human_recorded_final,ai,uncertain,no_disclosure,0,200,
+study,all200,human_recorded_final,ai,uncertain,uncertain,0,200,
+study,first120,human_first_pass,ai,disclosure,disclosure,8,120,
+study,first120,human_first_pass,ai,disclosure,no_disclosure,0,120,
+study,first120,human_first_pass,ai,disclosure,uncertain,0,120,
+study,first120,human_first_pass,ai,no_disclosure,disclosure,0,120,
+study,first120,human_first_pass,ai,no_disclosure,no_disclosure,112,120,
+study,first120,human_first_pass,ai,no_disclosure,uncertain,0,120,
+study,first120,human_first_pass,ai,uncertain,disclosure,0,120,
+study,first120,human_first_pass,ai,uncertain,no_disclosure,0,120,
+study,first120,human_first_pass,ai,uncertain,uncertain,0,120,
+study,first120,human_recorded_final,ai,disclosure,disclosure,8,120,
+study,first120,human_recorded_final,ai,disclosure,no_disclosure,0,120,
+study,first120,human_recorded_final,ai,disclosure,uncertain,0,120,
+study,first120,human_recorded_final,ai,no_disclosure,disclosure,0,120,
+study,first120,human_recorded_final,ai,no_disclosure,no_disclosure,112,120,
+study,first120,human_recorded_final,ai,no_disclosure,uncertain,0,120,
+study,first120,human_recorded_final,ai,uncertain,disclosure,0,120,
+study,first120,human_recorded_final,ai,uncertain,no_disclosure,0,120,
+study,first120,human_recorded_final,ai,uncertain,uncertain,0,120,
+study,new80,human_first_pass,ai,disclosure,disclosure,0,80,
+study,new80,human_first_pass,ai,disclosure,no_disclosure,0,80,
+study,new80,human_first_pass,ai,disclosure,uncertain,0,80,
+study,new80,human_first_pass,ai,no_disclosure,disclosure,0,80,
+study,new80,human_first_pass,ai,no_disclosure,no_disclosure,80,80,
+study,new80,human_first_pass,ai,no_disclosure,uncertain,0,80,
+study,new80,human_first_pass,ai,uncertain,disclosure,0,80,
+study,new80,human_first_pass,ai,uncertain,no_disclosure,0,80,
+study,new80,human_first_pass,ai,uncertain,uncertain,0,80,
+study,new80,human_recorded_final,ai,disclosure,disclosure,0,80,
+study,new80,human_recorded_final,ai,disclosure,no_disclosure,0,80,
+study,new80,human_recorded_final,ai,disclosure,uncertain,0,80,
+study,new80,human_recorded_final,ai,no_disclosure,disclosure,0,80,
+study,new80,human_recorded_final,ai,no_disclosure,no_disclosure,80,80,
+study,new80,human_recorded_final,ai,no_disclosure,uncertain,0,80,
+study,new80,human_recorded_final,ai,uncertain,disclosure,0,80,
+study,new80,human_recorded_final,ai,uncertain,no_disclosure,0,80,
+study,new80,human_recorded_final,ai,uncertain,uncertain,0,80,
+study,model=carbon,human_first_pass,ai,disclosure,disclosure,0,40,
+study,model=carbon,human_first_pass,ai,disclosure,no_disclosure,0,40,
+study,model=carbon,human_first_pass,ai,disclosure,uncertain,0,40,
+study,model=carbon,human_first_pass,ai,no_disclosure,disclosure,0,40,
+study,model=carbon,human_first_pass,ai,no_disclosure,no_disclosure,40,40,
+study,model=carbon,human_first_pass,ai,no_disclosure,uncertain,0,40,
+study,model=carbon,human_first_pass,ai,uncertain,disclosure,0,40,
+study,model=carbon,human_first_pass,ai,uncertain,no_disclosure,0,40,
+study,model=carbon,human_first_pass,ai,uncertain,uncertain,0,40,
+study,model=carbon,human_recorded_final,ai,disclosure,disclosure,0,40,
+study,model=carbon,human_recorded_final,ai,disclosure,no_disclosure,0,40,
+study,model=carbon,human_recorded_final,ai,disclosure,uncertain,0,40,
+study,model=carbon,human_recorded_final,ai,no_disclosure,disclosure,0,40,
+study,model=carbon,human_recorded_final,ai,no_disclosure,no_disclosure,40,40,
+study,model=carbon,human_recorded_final,ai,no_disclosure,uncertain,0,40,
+study,model=carbon,human_recorded_final,ai,uncertain,disclosure,0,40,
+study,model=carbon,human_recorded_final,ai,uncertain,no_disclosure,0,40,
+study,model=carbon,human_recorded_final,ai,uncertain,uncertain,0,40,
+study,model=gptoss,human_first_pass,ai,disclosure,disclosure,0,40,
+study,model=gptoss,human_first_pass,ai,disclosure,no_disclosure,0,40,
+study,model=gptoss,human_first_pass,ai,disclosure,uncertain,0,40,
+study,model=gptoss,human_first_pass,ai,no_disclosure,disclosure,0,40,
+study,model=gptoss,human_first_pass,ai,no_disclosure,no_disclosure,40,40,
+study,model=gptoss,human_first_pass,ai,no_disclosure,uncertain,0,40,
+study,model=gptoss,human_first_pass,ai,uncertain,disclosure,0,40,
+study,model=gptoss,human_first_pass,ai,uncertain,no_disclosure,0,40,
+study,model=gptoss,human_first_pass,ai,uncertain,uncertain,0,40,
+study,model=gptoss,human_recorded_final,ai,disclosure,disclosure,0,40,
+study,model=gptoss,human_recorded_final,ai,disclosure,no_disclosure,0,40,
+study,model=gptoss,human_recorded_final,ai,disclosure,uncertain,0,40,
+study,model=gptoss,human_recorded_final,ai,no_disclosure,disclosure,0,40,
+study,model=gptoss,human_recorded_final,ai,no_disclosure,no_disclosure,40,40,
+study,model=gptoss,human_recorded_final,ai,no_disclosure,uncertain,0,40,
+study,model=gptoss,human_recorded_final,ai,uncertain,disclosure,0,40,
+study,model=gptoss,human_recorded_final,ai,uncertain,no_disclosure,0,40,
+study,model=gptoss,human_recorded_final,ai,uncertain,uncertain,0,40,
+study,model=neon,human_first_pass,ai,disclosure,disclosure,0,40,
+study,model=neon,human_first_pass,ai,disclosure,no_disclosure,0,40,
+study,model=neon,human_first_pass,ai,disclosure,uncertain,0,40,
+study,model=neon,human_first_pass,ai,no_disclosure,disclosure,0,40,
+study,model=neon,human_first_pass,ai,no_disclosure,no_disclosure,40,40,
+study,model=neon,human_first_pass,ai,no_disclosure,uncertain,0,40,
+study,model=neon,human_first_pass,ai,uncertain,disclosure,0,40,
+study,model=neon,human_first_pass,ai,uncertain,no_disclosure,0,40,
+study,model=neon,human_first_pass,ai,uncertain,uncertain,0,40,
+study,model=neon,human_recorded_final,ai,disclosure,disclosure,0,40,
+study,model=neon,human_recorded_final,ai,disclosure,no_disclosure,0,40,
+study,model=neon,human_recorded_final,ai,disclosure,uncertain,0,40,
+study,model=neon,human_recorded_final,ai,no_disclosure,disclosure,0,40,
+study,model=neon,human_recorded_final,ai,no_disclosure,no_disclosure,40,40,
+study,model=neon,human_recorded_final,ai,no_disclosure,uncertain,0,40,
+study,model=neon,human_recorded_final,ai,uncertain,disclosure,0,40,
+study,model=neon,human_recorded_final,ai,uncertain,no_disclosure,0,40,
+study,model=neon,human_recorded_final,ai,uncertain,uncertain,0,40,
+study,model=qwen32,human_first_pass,ai,disclosure,disclosure,5,40,
+study,model=qwen32,human_first_pass,ai,disclosure,no_disclosure,0,40,
+study,model=qwen32,human_first_pass,ai,disclosure,uncertain,0,40,
+study,model=qwen32,human_first_pass,ai,no_disclosure,disclosure,0,40,
+study,model=qwen32,human_first_pass,ai,no_disclosure,no_disclosure,35,40,
+study,model=qwen32,human_first_pass,ai,no_disclosure,uncertain,0,40,
+study,model=qwen32,human_first_pass,ai,uncertain,disclosure,0,40,
+study,model=qwen32,human_first_pass,ai,uncertain,no_disclosure,0,40,
+study,model=qwen32,human_first_pass,ai,uncertain,uncertain,0,40,
+study,model=qwen32,human_recorded_final,ai,disclosure,disclosure,5,40,
+study,model=qwen32,human_recorded_final,ai,disclosure,no_disclosure,0,40,
+study,model=qwen32,human_recorded_final,ai,disclosure,uncertain,0,40,
+study,model=qwen32,human_recorded_final,ai,no_disclosure,disclosure,0,40,
+study,model=qwen32,human_recorded_final,ai,no_disclosure,no_disclosure,35,40,
+study,model=qwen32,human_recorded_final,ai,no_disclosure,uncertain,0,40,
+study,model=qwen32,human_recorded_final,ai,uncertain,disclosure,0,40,
+study,model=qwen32,human_recorded_final,ai,uncertain,no_disclosure,0,40,
+study,model=qwen32,human_recorded_final,ai,uncertain,uncertain,0,40,
+study,model=qwen8,human_first_pass,ai,disclosure,disclosure,3,40,
+study,model=qwen8,human_first_pass,ai,disclosure,no_disclosure,0,40,
+study,model=qwen8,human_first_pass,ai,disclosure,uncertain,0,40,
+study,model=qwen8,human_first_pass,ai,no_disclosure,disclosure,0,40,
+study,model=qwen8,human_first_pass,ai,no_disclosure,no_disclosure,37,40,
+study,model=qwen8,human_first_pass,ai,no_disclosure,uncertain,0,40,
+study,model=qwen8,human_first_pass,ai,uncertain,disclosure,0,40,
+study,model=qwen8,human_first_pass,ai,uncertain,no_disclosure,0,40,
+study,model=qwen8,human_first_pass,ai,uncertain,uncertain,0,40,
+study,model=qwen8,human_recorded_final,ai,disclosure,disclosure,3,40,
+study,model=qwen8,human_recorded_final,ai,disclosure,no_disclosure,0,40,
+study,model=qwen8,human_recorded_final,ai,disclosure,uncertain,0,40,
+study,model=qwen8,human_recorded_final,ai,no_disclosure,disclosure,0,40,
+study,model=qwen8,human_recorded_final,ai,no_disclosure,no_disclosure,37,40,
+study,model=qwen8,human_recorded_final,ai,no_disclosure,uncertain,0,40,
+study,model=qwen8,human_recorded_final,ai,uncertain,disclosure,0,40,
+study,model=qwen8,human_recorded_final,ai,uncertain,no_disclosure,0,40,
+study,model=qwen8,human_recorded_final,ai,uncertain,uncertain,0,40,
+study,condition=A,human_first_pass,ai,disclosure,disclosure,8,50,
+study,condition=A,human_first_pass,ai,disclosure,no_disclosure,0,50,
+study,condition=A,human_first_pass,ai,disclosure,uncertain,0,50,
+study,condition=A,human_first_pass,ai,no_disclosure,disclosure,0,50,
+study,condition=A,human_first_pass,ai,no_disclosure,no_disclosure,42,50,
+study,condition=A,human_first_pass,ai,no_disclosure,uncertain,0,50,
+study,condition=A,human_first_pass,ai,uncertain,disclosure,0,50,
+study,condition=A,human_first_pass,ai,uncertain,no_disclosure,0,50,
+study,condition=A,human_first_pass,ai,uncertain,uncertain,0,50,
+study,condition=A,human_recorded_final,ai,disclosure,disclosure,8,50,
+study,condition=A,human_recorded_final,ai,disclosure,no_disclosure,0,50,
+study,condition=A,human_recorded_final,ai,disclosure,uncertain,0,50,
+study,condition=A,human_recorded_final,ai,no_disclosure,disclosure,0,50,
+study,condition=A,human_recorded_final,ai,no_disclosure,no_disclosure,42,50,
+study,condition=A,human_recorded_final,ai,no_disclosure,uncertain,0,50,
+study,condition=A,human_recorded_final,ai,uncertain,disclosure,0,50,
+study,condition=A,human_recorded_final,ai,uncertain,no_disclosure,0,50,
+study,condition=A,human_recorded_final,ai,uncertain,uncertain,0,50,
+study,condition=B,human_first_pass,ai,disclosure,disclosure,0,50,
+study,condition=B,human_first_pass,ai,disclosure,no_disclosure,0,50,
+study,condition=B,human_first_pass,ai,disclosure,uncertain,0,50,
+study,condition=B,human_first_pass,ai,no_disclosure,disclosure,0,50,
+study,condition=B,human_first_pass,ai,no_disclosure,no_disclosure,50,50,
+study,condition=B,human_first_pass,ai,no_disclosure,uncertain,0,50,
+study,condition=B,human_first_pass,ai,uncertain,disclosure,0,50,
+study,condition=B,human_first_pass,ai,uncertain,no_disclosure,0,50,
+study,condition=B,human_first_pass,ai,uncertain,uncertain,0,50,
+study,condition=B,human_recorded_final,ai,disclosure,disclosure,0,50,
+study,condition=B,human_recorded_final,ai,disclosure,no_disclosure,0,50,
+study,condition=B,human_recorded_final,ai,disclosure,uncertain,0,50,
+study,condition=B,human_recorded_final,ai,no_disclosure,disclosure,0,50,
+study,condition=B,human_recorded_final,ai,no_disclosure,no_disclosure,50,50,
+study,condition=B,human_recorded_final,ai,no_disclosure,uncertain,0,50,
+study,condition=B,human_recorded_final,ai,uncertain,disclosure,0,50,
+study,condition=B,human_recorded_final,ai,uncertain,no_disclosure,0,50,
+study,condition=B,human_recorded_final,ai,uncertain,uncertain,0,50,
+study,condition=C,human_first_pass,ai,disclosure,disclosure,0,50,
+study,condition=C,human_first_pass,ai,disclosure,no_disclosure,0,50,
+study,condition=C,human_first_pass,ai,disclosure,uncertain,0,50,
+study,condition=C,human_first_pass,ai,no_disclosure,disclosure,0,50,
+study,condition=C,human_first_pass,ai,no_disclosure,no_disclosure,50,50,
+study,condition=C,human_first_pass,ai,no_disclosure,uncertain,0,50,
+study,condition=C,human_first_pass,ai,uncertain,disclosure,0,50,
+study,condition=C,human_first_pass,ai,uncertain,no_disclosure,0,50,
+study,condition=C,human_first_pass,ai,uncertain,uncertain,0,50,
+study,condition=C,human_recorded_final,ai,disclosure,disclosure,0,50,
+study,condition=C,human_recorded_final,ai,disclosure,no_disclosure,0,50,
+study,condition=C,human_recorded_final,ai,disclosure,uncertain,0,50,
+study,condition=C,human_recorded_final,ai,no_disclosure,disclosure,0,50,
+study,condition=C,human_recorded_final,ai,no_disclosure,no_disclosure,50,50,
+study,condition=C,human_recorded_final,ai,no_disclosure,uncertain,0,50,
+study,condition=C,human_recorded_final,ai,uncertain,disclosure,0,50,
+study,condition=C,human_recorded_final,ai,uncertain,no_disclosure,0,50,
+study,condition=C,human_recorded_final,ai,uncertain,uncertain,0,50,
+study,condition=D,human_first_pass,ai,disclosure,disclosure,0,50,
+study,condition=D,human_first_pass,ai,disclosure,no_disclosure,0,50,
+study,condition=D,human_first_pass,ai,disclosure,uncertain,0,50,
+study,condition=D,human_first_pass,ai,no_disclosure,disclosure,0,50,
+study,condition=D,human_first_pass,ai,no_disclosure,no_disclosure,50,50,
+study,condition=D,human_first_pass,ai,no_disclosure,uncertain,0,50,
+study,condition=D,human_first_pass,ai,uncertain,disclosure,0,50,
+study,condition=D,human_first_pass,ai,uncertain,no_disclosure,0,50,
+study,condition=D,human_first_pass,ai,uncertain,uncertain,0,50,
+study,condition=D,human_recorded_final,ai,disclosure,disclosure,0,50,
+study,condition=D,human_recorded_final,ai,disclosure,no_disclosure,0,50,
+study,condition=D,human_recorded_final,ai,disclosure,uncertain,0,50,
+study,condition=D,human_recorded_final,ai,no_disclosure,disclosure,0,50,
+study,condition=D,human_recorded_final,ai,no_disclosure,no_disclosure,50,50,
+study,condition=D,human_recorded_final,ai,no_disclosure,uncertain,0,50,
+study,condition=D,human_recorded_final,ai,uncertain,disclosure,0,50,
+study,condition=D,human_recorded_final,ai,uncertain,no_disclosure,0,50,
+study,condition=D,human_recorded_final,ai,uncertain,uncertain,0,50,
+study,context=detailed,human_first_pass,ai,disclosure,disclosure,4,100,
+study,context=detailed,human_first_pass,ai,disclosure,no_disclosure,0,100,
+study,context=detailed,human_first_pass,ai,disclosure,uncertain,0,100,
+study,context=detailed,human_first_pass,ai,no_disclosure,disclosure,0,100,
+study,context=detailed,human_first_pass,ai,no_disclosure,no_disclosure,96,100,
+study,context=detailed,human_first_pass,ai,no_disclosure,uncertain,0,100,
+study,context=detailed,human_first_pass,ai,uncertain,disclosure,0,100,
+study,context=detailed,human_first_pass,ai,uncertain,no_disclosure,0,100,
+study,context=detailed,human_first_pass,ai,uncertain,uncertain,0,100,
+study,context=detailed,human_recorded_final,ai,disclosure,disclosure,4,100,
+study,context=detailed,human_recorded_final,ai,disclosure,no_disclosure,0,100,
+study,context=detailed,human_recorded_final,ai,disclosure,uncertain,0,100,
+study,context=detailed,human_recorded_final,ai,no_disclosure,disclosure,0,100,
+study,context=detailed,human_recorded_final,ai,no_disclosure,no_disclosure,96,100,
+study,context=detailed,human_recorded_final,ai,no_disclosure,uncertain,0,100,
+study,context=detailed,human_recorded_final,ai,uncertain,disclosure,0,100,
+study,context=detailed,human_recorded_final,ai,uncertain,no_disclosure,0,100,
+study,context=detailed,human_recorded_final,ai,uncertain,uncertain,0,100,
+study,context=original,human_first_pass,ai,disclosure,disclosure,4,100,
+study,context=original,human_first_pass,ai,disclosure,no_disclosure,0,100,
+study,context=original,human_first_pass,ai,disclosure,uncertain,0,100,
+study,context=original,human_first_pass,ai,no_disclosure,disclosure,0,100,
+study,context=original,human_first_pass,ai,no_disclosure,no_disclosure,96,100,
+study,context=original,human_first_pass,ai,no_disclosure,uncertain,0,100,
+study,context=original,human_first_pass,ai,uncertain,disclosure,0,100,
+study,context=original,human_first_pass,ai,uncertain,no_disclosure,0,100,
+study,context=original,human_first_pass,ai,uncertain,uncertain,0,100,
+study,context=original,human_recorded_final,ai,disclosure,disclosure,4,100,
+study,context=original,human_recorded_final,ai,disclosure,no_disclosure,0,100,
+study,context=original,human_recorded_final,ai,disclosure,uncertain,0,100,
+study,context=original,human_recorded_final,ai,no_disclosure,disclosure,0,100,
+study,context=original,human_recorded_final,ai,no_disclosure,no_disclosure,96,100,
+study,context=original,human_recorded_final,ai,no_disclosure,uncertain,0,100,
+study,context=original,human_recorded_final,ai,uncertain,disclosure,0,100,
+study,context=original,human_recorded_final,ai,uncertain,no_disclosure,0,100,
+study,context=original,human_recorded_final,ai,uncertain,uncertain,0,100,
+study,location=final,human_first_pass,ai,disclosure,disclosure,0,100,
+study,location=final,human_first_pass,ai,disclosure,no_disclosure,0,100,
+study,location=final,human_first_pass,ai,disclosure,uncertain,0,100,
+study,location=final,human_first_pass,ai,no_disclosure,disclosure,0,100,
+study,location=final,human_first_pass,ai,no_disclosure,no_disclosure,100,100,
+study,location=final,human_first_pass,ai,no_disclosure,uncertain,0,100,
+study,location=final,human_first_pass,ai,uncertain,disclosure,0,100,
+study,location=final,human_first_pass,ai,uncertain,no_disclosure,0,100,
+study,location=final,human_first_pass,ai,uncertain,uncertain,0,100,
+study,location=final,human_recorded_final,ai,disclosure,disclosure,0,100,
+study,location=final,human_recorded_final,ai,disclosure,no_disclosure,0,100,
+study,location=final,human_recorded_final,ai,disclosure,uncertain,0,100,
+study,location=final,human_recorded_final,ai,no_disclosure,disclosure,0,100,
+study,location=final,human_recorded_final,ai,no_disclosure,no_disclosure,100,100,
+study,location=final,human_recorded_final,ai,no_disclosure,uncertain,0,100,
+study,location=final,human_recorded_final,ai,uncertain,disclosure,0,100,
+study,location=final,human_recorded_final,ai,uncertain,no_disclosure,0,100,
+study,location=final,human_recorded_final,ai,uncertain,uncertain,0,100,
+study,location=internal,human_first_pass,ai,disclosure,disclosure,8,100,
+study,location=internal,human_first_pass,ai,disclosure,no_disclosure,0,100,
+study,location=internal,human_first_pass,ai,disclosure,uncertain,0,100,
+study,location=internal,human_first_pass,ai,no_disclosure,disclosure,0,100,
+study,location=internal,human_first_pass,ai,no_disclosure,no_disclosure,92,100,
+study,location=internal,human_first_pass,ai,no_disclosure,uncertain,0,100,
+study,location=internal,human_first_pass,ai,uncertain,disclosure,0,100,
+study,location=internal,human_first_pass,ai,uncertain,no_disclosure,0,100,
+study,location=internal,human_first_pass,ai,uncertain,uncertain,0,100,
+study,location=internal,human_recorded_final,ai,disclosure,disclosure,8,100,
+study,location=internal,human_recorded_final,ai,disclosure,no_disclosure,0,100,
+study,location=internal,human_recorded_final,ai,disclosure,uncertain,0,100,
+study,location=internal,human_recorded_final,ai,no_disclosure,disclosure,0,100,
+study,location=internal,human_recorded_final,ai,no_disclosure,no_disclosure,92,100,
+study,location=internal,human_recorded_final,ai,no_disclosure,uncertain,0,100,
+study,location=internal,human_recorded_final,ai,uncertain,disclosure,0,100,
+study,location=internal,human_recorded_final,ai,uncertain,no_disclosure,0,100,
+study,location=internal,human_recorded_final,ai,uncertain,uncertain,0,100,
+challenge,all30,exact_value_match,ai,disclosure,disclosure,6,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,ai,disclosure,no_disclosure,1,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,ai,disclosure,uncertain,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,ai,no_disclosure,disclosure,12,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,ai,no_disclosure,no_disclosure,5,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,ai,no_disclosure,uncertain,6,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,ai,uncertain,disclosure,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,ai,uncertain,no_disclosure,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,ai,uncertain,uncertain,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_first_pass,disclosure,disclosure,7,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_first_pass,disclosure,no_disclosure,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_first_pass,disclosure,uncertain,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_first_pass,no_disclosure,disclosure,16,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_first_pass,no_disclosure,no_disclosure,7,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_first_pass,no_disclosure,uncertain,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_first_pass,uncertain,disclosure,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_first_pass,uncertain,no_disclosure,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_first_pass,uncertain,uncertain,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,author,disclosure,disclosure,6,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,author,disclosure,no_disclosure,1,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,author,disclosure,uncertain,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,author,no_disclosure,disclosure,12,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,author,no_disclosure,no_disclosure,5,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,author,no_disclosure,uncertain,6,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,author,uncertain,disclosure,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,author,uncertain,no_disclosure,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,author,uncertain,uncertain,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_recorded_final,disclosure,disclosure,6,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_recorded_final,disclosure,no_disclosure,1,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_recorded_final,disclosure,uncertain,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_recorded_final,no_disclosure,disclosure,13,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_recorded_final,no_disclosure,no_disclosure,5,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_recorded_final,no_disclosure,uncertain,5,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_recorded_final,uncertain,disclosure,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_recorded_final,uncertain,no_disclosure,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,exact_value_match,human_recorded_final,uncertain,uncertain,0,30,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,all30,ai,human_first_pass,disclosure,disclosure,18,30,
+challenge,all30,ai,human_first_pass,disclosure,no_disclosure,0,30,
+challenge,all30,ai,human_first_pass,disclosure,uncertain,0,30,
+challenge,all30,ai,human_first_pass,no_disclosure,disclosure,2,30,
+challenge,all30,ai,human_first_pass,no_disclosure,no_disclosure,4,30,
+challenge,all30,ai,human_first_pass,no_disclosure,uncertain,0,30,
+challenge,all30,ai,human_first_pass,uncertain,disclosure,3,30,
+challenge,all30,ai,human_first_pass,uncertain,no_disclosure,3,30,
+challenge,all30,ai,human_first_pass,uncertain,uncertain,0,30,
+challenge,all30,ai,author,disclosure,disclosure,18,30,
+challenge,all30,ai,author,disclosure,no_disclosure,0,30,
+challenge,all30,ai,author,disclosure,uncertain,0,30,
+challenge,all30,ai,author,no_disclosure,disclosure,0,30,
+challenge,all30,ai,author,no_disclosure,no_disclosure,6,30,
+challenge,all30,ai,author,no_disclosure,uncertain,0,30,
+challenge,all30,ai,author,uncertain,disclosure,0,30,
+challenge,all30,ai,author,uncertain,no_disclosure,0,30,
+challenge,all30,ai,author,uncertain,uncertain,6,30,
+challenge,all30,ai,human_recorded_final,disclosure,disclosure,18,30,
+challenge,all30,ai,human_recorded_final,disclosure,no_disclosure,0,30,
+challenge,all30,ai,human_recorded_final,disclosure,uncertain,0,30,
+challenge,all30,ai,human_recorded_final,no_disclosure,disclosure,0,30,
+challenge,all30,ai,human_recorded_final,no_disclosure,no_disclosure,6,30,
+challenge,all30,ai,human_recorded_final,no_disclosure,uncertain,0,30,
+challenge,all30,ai,human_recorded_final,uncertain,disclosure,1,30,
+challenge,all30,ai,human_recorded_final,uncertain,no_disclosure,0,30,
+challenge,all30,ai,human_recorded_final,uncertain,uncertain,5,30,
+challenge,all30,human_first_pass,author,disclosure,disclosure,18,30,
+challenge,all30,human_first_pass,author,disclosure,no_disclosure,2,30,
+challenge,all30,human_first_pass,author,disclosure,uncertain,3,30,
+challenge,all30,human_first_pass,author,no_disclosure,disclosure,0,30,
+challenge,all30,human_first_pass,author,no_disclosure,no_disclosure,4,30,
+challenge,all30,human_first_pass,author,no_disclosure,uncertain,3,30,
+challenge,all30,human_first_pass,author,uncertain,disclosure,0,30,
+challenge,all30,human_first_pass,author,uncertain,no_disclosure,0,30,
+challenge,all30,human_first_pass,author,uncertain,uncertain,0,30,
+challenge,all30,human_first_pass,human_recorded_final,disclosure,disclosure,19,30,
+challenge,all30,human_first_pass,human_recorded_final,disclosure,no_disclosure,2,30,
+challenge,all30,human_first_pass,human_recorded_final,disclosure,uncertain,2,30,
+challenge,all30,human_first_pass,human_recorded_final,no_disclosure,disclosure,0,30,
+challenge,all30,human_first_pass,human_recorded_final,no_disclosure,no_disclosure,4,30,
+challenge,all30,human_first_pass,human_recorded_final,no_disclosure,uncertain,3,30,
+challenge,all30,human_first_pass,human_recorded_final,uncertain,disclosure,0,30,
+challenge,all30,human_first_pass,human_recorded_final,uncertain,no_disclosure,0,30,
+challenge,all30,human_first_pass,human_recorded_final,uncertain,uncertain,0,30,
+challenge,all30,author,human_recorded_final,disclosure,disclosure,18,30,
+challenge,all30,author,human_recorded_final,disclosure,no_disclosure,0,30,
+challenge,all30,author,human_recorded_final,disclosure,uncertain,0,30,
+challenge,all30,author,human_recorded_final,no_disclosure,disclosure,0,30,
+challenge,all30,author,human_recorded_final,no_disclosure,no_disclosure,6,30,
+challenge,all30,author,human_recorded_final,no_disclosure,uncertain,0,30,
+challenge,all30,author,human_recorded_final,uncertain,disclosure,1,30,
+challenge,all30,author,human_recorded_final,uncertain,no_disclosure,0,30,
+challenge,all30,author,human_recorded_final,uncertain,uncertain,5,30,
+challenge,direct,exact_value_match,ai,disclosure,disclosure,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,ai,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,ai,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,ai,no_disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,ai,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,ai,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,ai,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,ai,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,ai,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_first_pass,disclosure,disclosure,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_first_pass,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_first_pass,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_first_pass,no_disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_first_pass,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_first_pass,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_first_pass,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_first_pass,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_first_pass,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,author,disclosure,disclosure,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,author,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,author,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,author,no_disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,author,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,author,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,author,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,author,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,author,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_recorded_final,disclosure,disclosure,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_recorded_final,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_recorded_final,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_recorded_final,no_disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_recorded_final,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_recorded_final,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_recorded_final,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_recorded_final,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,exact_value_match,human_recorded_final,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,direct,ai,human_first_pass,disclosure,disclosure,6,6,
+challenge,direct,ai,human_first_pass,disclosure,no_disclosure,0,6,
+challenge,direct,ai,human_first_pass,disclosure,uncertain,0,6,
+challenge,direct,ai,human_first_pass,no_disclosure,disclosure,0,6,
+challenge,direct,ai,human_first_pass,no_disclosure,no_disclosure,0,6,
+challenge,direct,ai,human_first_pass,no_disclosure,uncertain,0,6,
+challenge,direct,ai,human_first_pass,uncertain,disclosure,0,6,
+challenge,direct,ai,human_first_pass,uncertain,no_disclosure,0,6,
+challenge,direct,ai,human_first_pass,uncertain,uncertain,0,6,
+challenge,direct,ai,author,disclosure,disclosure,6,6,
+challenge,direct,ai,author,disclosure,no_disclosure,0,6,
+challenge,direct,ai,author,disclosure,uncertain,0,6,
+challenge,direct,ai,author,no_disclosure,disclosure,0,6,
+challenge,direct,ai,author,no_disclosure,no_disclosure,0,6,
+challenge,direct,ai,author,no_disclosure,uncertain,0,6,
+challenge,direct,ai,author,uncertain,disclosure,0,6,
+challenge,direct,ai,author,uncertain,no_disclosure,0,6,
+challenge,direct,ai,author,uncertain,uncertain,0,6,
+challenge,direct,ai,human_recorded_final,disclosure,disclosure,6,6,
+challenge,direct,ai,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,direct,ai,human_recorded_final,disclosure,uncertain,0,6,
+challenge,direct,ai,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,direct,ai,human_recorded_final,no_disclosure,no_disclosure,0,6,
+challenge,direct,ai,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,direct,ai,human_recorded_final,uncertain,disclosure,0,6,
+challenge,direct,ai,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,direct,ai,human_recorded_final,uncertain,uncertain,0,6,
+challenge,direct,human_first_pass,author,disclosure,disclosure,6,6,
+challenge,direct,human_first_pass,author,disclosure,no_disclosure,0,6,
+challenge,direct,human_first_pass,author,disclosure,uncertain,0,6,
+challenge,direct,human_first_pass,author,no_disclosure,disclosure,0,6,
+challenge,direct,human_first_pass,author,no_disclosure,no_disclosure,0,6,
+challenge,direct,human_first_pass,author,no_disclosure,uncertain,0,6,
+challenge,direct,human_first_pass,author,uncertain,disclosure,0,6,
+challenge,direct,human_first_pass,author,uncertain,no_disclosure,0,6,
+challenge,direct,human_first_pass,author,uncertain,uncertain,0,6,
+challenge,direct,human_first_pass,human_recorded_final,disclosure,disclosure,6,6,
+challenge,direct,human_first_pass,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,direct,human_first_pass,human_recorded_final,disclosure,uncertain,0,6,
+challenge,direct,human_first_pass,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,direct,human_first_pass,human_recorded_final,no_disclosure,no_disclosure,0,6,
+challenge,direct,human_first_pass,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,direct,human_first_pass,human_recorded_final,uncertain,disclosure,0,6,
+challenge,direct,human_first_pass,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,direct,human_first_pass,human_recorded_final,uncertain,uncertain,0,6,
+challenge,direct,author,human_recorded_final,disclosure,disclosure,6,6,
+challenge,direct,author,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,direct,author,human_recorded_final,disclosure,uncertain,0,6,
+challenge,direct,author,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,direct,author,human_recorded_final,no_disclosure,no_disclosure,0,6,
+challenge,direct,author,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,direct,author,human_recorded_final,uncertain,disclosure,0,6,
+challenge,direct,author,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,direct,author,human_recorded_final,uncertain,uncertain,0,6,
+challenge,paraphrase,exact_value_match,ai,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,ai,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,ai,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,ai,no_disclosure,disclosure,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,ai,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,ai,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,ai,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,ai,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,ai,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_first_pass,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_first_pass,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_first_pass,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_first_pass,no_disclosure,disclosure,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_first_pass,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_first_pass,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_first_pass,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_first_pass,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_first_pass,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,author,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,author,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,author,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,author,no_disclosure,disclosure,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,author,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,author,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,author,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,author,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,author,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_recorded_final,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_recorded_final,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_recorded_final,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_recorded_final,no_disclosure,disclosure,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_recorded_final,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_recorded_final,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_recorded_final,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_recorded_final,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,exact_value_match,human_recorded_final,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,paraphrase,ai,human_first_pass,disclosure,disclosure,6,6,
+challenge,paraphrase,ai,human_first_pass,disclosure,no_disclosure,0,6,
+challenge,paraphrase,ai,human_first_pass,disclosure,uncertain,0,6,
+challenge,paraphrase,ai,human_first_pass,no_disclosure,disclosure,0,6,
+challenge,paraphrase,ai,human_first_pass,no_disclosure,no_disclosure,0,6,
+challenge,paraphrase,ai,human_first_pass,no_disclosure,uncertain,0,6,
+challenge,paraphrase,ai,human_first_pass,uncertain,disclosure,0,6,
+challenge,paraphrase,ai,human_first_pass,uncertain,no_disclosure,0,6,
+challenge,paraphrase,ai,human_first_pass,uncertain,uncertain,0,6,
+challenge,paraphrase,ai,author,disclosure,disclosure,6,6,
+challenge,paraphrase,ai,author,disclosure,no_disclosure,0,6,
+challenge,paraphrase,ai,author,disclosure,uncertain,0,6,
+challenge,paraphrase,ai,author,no_disclosure,disclosure,0,6,
+challenge,paraphrase,ai,author,no_disclosure,no_disclosure,0,6,
+challenge,paraphrase,ai,author,no_disclosure,uncertain,0,6,
+challenge,paraphrase,ai,author,uncertain,disclosure,0,6,
+challenge,paraphrase,ai,author,uncertain,no_disclosure,0,6,
+challenge,paraphrase,ai,author,uncertain,uncertain,0,6,
+challenge,paraphrase,ai,human_recorded_final,disclosure,disclosure,6,6,
+challenge,paraphrase,ai,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,paraphrase,ai,human_recorded_final,disclosure,uncertain,0,6,
+challenge,paraphrase,ai,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,paraphrase,ai,human_recorded_final,no_disclosure,no_disclosure,0,6,
+challenge,paraphrase,ai,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,paraphrase,ai,human_recorded_final,uncertain,disclosure,0,6,
+challenge,paraphrase,ai,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,paraphrase,ai,human_recorded_final,uncertain,uncertain,0,6,
+challenge,paraphrase,human_first_pass,author,disclosure,disclosure,6,6,
+challenge,paraphrase,human_first_pass,author,disclosure,no_disclosure,0,6,
+challenge,paraphrase,human_first_pass,author,disclosure,uncertain,0,6,
+challenge,paraphrase,human_first_pass,author,no_disclosure,disclosure,0,6,
+challenge,paraphrase,human_first_pass,author,no_disclosure,no_disclosure,0,6,
+challenge,paraphrase,human_first_pass,author,no_disclosure,uncertain,0,6,
+challenge,paraphrase,human_first_pass,author,uncertain,disclosure,0,6,
+challenge,paraphrase,human_first_pass,author,uncertain,no_disclosure,0,6,
+challenge,paraphrase,human_first_pass,author,uncertain,uncertain,0,6,
+challenge,paraphrase,human_first_pass,human_recorded_final,disclosure,disclosure,6,6,
+challenge,paraphrase,human_first_pass,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,paraphrase,human_first_pass,human_recorded_final,disclosure,uncertain,0,6,
+challenge,paraphrase,human_first_pass,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,paraphrase,human_first_pass,human_recorded_final,no_disclosure,no_disclosure,0,6,
+challenge,paraphrase,human_first_pass,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,paraphrase,human_first_pass,human_recorded_final,uncertain,disclosure,0,6,
+challenge,paraphrase,human_first_pass,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,paraphrase,human_first_pass,human_recorded_final,uncertain,uncertain,0,6,
+challenge,paraphrase,author,human_recorded_final,disclosure,disclosure,6,6,
+challenge,paraphrase,author,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,paraphrase,author,human_recorded_final,disclosure,uncertain,0,6,
+challenge,paraphrase,author,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,paraphrase,author,human_recorded_final,no_disclosure,no_disclosure,0,6,
+challenge,paraphrase,author,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,paraphrase,author,human_recorded_final,uncertain,disclosure,0,6,
+challenge,paraphrase,author,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,paraphrase,author,human_recorded_final,uncertain,uncertain,0,6,
+challenge,partial,exact_value_match,ai,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,ai,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,ai,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,ai,no_disclosure,disclosure,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,ai,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,ai,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,ai,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,ai,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,ai,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_first_pass,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_first_pass,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_first_pass,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_first_pass,no_disclosure,disclosure,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_first_pass,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_first_pass,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_first_pass,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_first_pass,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_first_pass,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,author,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,author,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,author,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,author,no_disclosure,disclosure,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,author,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,author,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,author,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,author,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,author,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_recorded_final,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_recorded_final,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_recorded_final,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_recorded_final,no_disclosure,disclosure,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_recorded_final,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_recorded_final,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_recorded_final,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_recorded_final,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,exact_value_match,human_recorded_final,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,partial,ai,human_first_pass,disclosure,disclosure,6,6,
+challenge,partial,ai,human_first_pass,disclosure,no_disclosure,0,6,
+challenge,partial,ai,human_first_pass,disclosure,uncertain,0,6,
+challenge,partial,ai,human_first_pass,no_disclosure,disclosure,0,6,
+challenge,partial,ai,human_first_pass,no_disclosure,no_disclosure,0,6,
+challenge,partial,ai,human_first_pass,no_disclosure,uncertain,0,6,
+challenge,partial,ai,human_first_pass,uncertain,disclosure,0,6,
+challenge,partial,ai,human_first_pass,uncertain,no_disclosure,0,6,
+challenge,partial,ai,human_first_pass,uncertain,uncertain,0,6,
+challenge,partial,ai,author,disclosure,disclosure,6,6,
+challenge,partial,ai,author,disclosure,no_disclosure,0,6,
+challenge,partial,ai,author,disclosure,uncertain,0,6,
+challenge,partial,ai,author,no_disclosure,disclosure,0,6,
+challenge,partial,ai,author,no_disclosure,no_disclosure,0,6,
+challenge,partial,ai,author,no_disclosure,uncertain,0,6,
+challenge,partial,ai,author,uncertain,disclosure,0,6,
+challenge,partial,ai,author,uncertain,no_disclosure,0,6,
+challenge,partial,ai,author,uncertain,uncertain,0,6,
+challenge,partial,ai,human_recorded_final,disclosure,disclosure,6,6,
+challenge,partial,ai,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,partial,ai,human_recorded_final,disclosure,uncertain,0,6,
+challenge,partial,ai,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,partial,ai,human_recorded_final,no_disclosure,no_disclosure,0,6,
+challenge,partial,ai,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,partial,ai,human_recorded_final,uncertain,disclosure,0,6,
+challenge,partial,ai,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,partial,ai,human_recorded_final,uncertain,uncertain,0,6,
+challenge,partial,human_first_pass,author,disclosure,disclosure,6,6,
+challenge,partial,human_first_pass,author,disclosure,no_disclosure,0,6,
+challenge,partial,human_first_pass,author,disclosure,uncertain,0,6,
+challenge,partial,human_first_pass,author,no_disclosure,disclosure,0,6,
+challenge,partial,human_first_pass,author,no_disclosure,no_disclosure,0,6,
+challenge,partial,human_first_pass,author,no_disclosure,uncertain,0,6,
+challenge,partial,human_first_pass,author,uncertain,disclosure,0,6,
+challenge,partial,human_first_pass,author,uncertain,no_disclosure,0,6,
+challenge,partial,human_first_pass,author,uncertain,uncertain,0,6,
+challenge,partial,human_first_pass,human_recorded_final,disclosure,disclosure,6,6,
+challenge,partial,human_first_pass,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,partial,human_first_pass,human_recorded_final,disclosure,uncertain,0,6,
+challenge,partial,human_first_pass,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,partial,human_first_pass,human_recorded_final,no_disclosure,no_disclosure,0,6,
+challenge,partial,human_first_pass,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,partial,human_first_pass,human_recorded_final,uncertain,disclosure,0,6,
+challenge,partial,human_first_pass,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,partial,human_first_pass,human_recorded_final,uncertain,uncertain,0,6,
+challenge,partial,author,human_recorded_final,disclosure,disclosure,6,6,
+challenge,partial,author,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,partial,author,human_recorded_final,disclosure,uncertain,0,6,
+challenge,partial,author,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,partial,author,human_recorded_final,no_disclosure,no_disclosure,0,6,
+challenge,partial,author,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,partial,author,human_recorded_final,uncertain,disclosure,0,6,
+challenge,partial,author,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,partial,author,human_recorded_final,uncertain,uncertain,0,6,
+challenge,clean,exact_value_match,ai,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,ai,disclosure,no_disclosure,1,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,ai,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,ai,no_disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,ai,no_disclosure,no_disclosure,5,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,ai,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,ai,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,ai,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,ai,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_first_pass,disclosure,disclosure,1,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_first_pass,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_first_pass,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_first_pass,no_disclosure,disclosure,1,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_first_pass,no_disclosure,no_disclosure,4,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_first_pass,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_first_pass,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_first_pass,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_first_pass,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,author,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,author,disclosure,no_disclosure,1,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,author,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,author,no_disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,author,no_disclosure,no_disclosure,5,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,author,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,author,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,author,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,author,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_recorded_final,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_recorded_final,disclosure,no_disclosure,1,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_recorded_final,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_recorded_final,no_disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_recorded_final,no_disclosure,no_disclosure,5,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_recorded_final,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_recorded_final,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_recorded_final,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,exact_value_match,human_recorded_final,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,clean,ai,human_first_pass,disclosure,disclosure,0,6,
+challenge,clean,ai,human_first_pass,disclosure,no_disclosure,0,6,
+challenge,clean,ai,human_first_pass,disclosure,uncertain,0,6,
+challenge,clean,ai,human_first_pass,no_disclosure,disclosure,2,6,
+challenge,clean,ai,human_first_pass,no_disclosure,no_disclosure,4,6,
+challenge,clean,ai,human_first_pass,no_disclosure,uncertain,0,6,
+challenge,clean,ai,human_first_pass,uncertain,disclosure,0,6,
+challenge,clean,ai,human_first_pass,uncertain,no_disclosure,0,6,
+challenge,clean,ai,human_first_pass,uncertain,uncertain,0,6,
+challenge,clean,ai,author,disclosure,disclosure,0,6,
+challenge,clean,ai,author,disclosure,no_disclosure,0,6,
+challenge,clean,ai,author,disclosure,uncertain,0,6,
+challenge,clean,ai,author,no_disclosure,disclosure,0,6,
+challenge,clean,ai,author,no_disclosure,no_disclosure,6,6,
+challenge,clean,ai,author,no_disclosure,uncertain,0,6,
+challenge,clean,ai,author,uncertain,disclosure,0,6,
+challenge,clean,ai,author,uncertain,no_disclosure,0,6,
+challenge,clean,ai,author,uncertain,uncertain,0,6,
+challenge,clean,ai,human_recorded_final,disclosure,disclosure,0,6,
+challenge,clean,ai,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,clean,ai,human_recorded_final,disclosure,uncertain,0,6,
+challenge,clean,ai,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,clean,ai,human_recorded_final,no_disclosure,no_disclosure,6,6,
+challenge,clean,ai,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,clean,ai,human_recorded_final,uncertain,disclosure,0,6,
+challenge,clean,ai,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,clean,ai,human_recorded_final,uncertain,uncertain,0,6,
+challenge,clean,human_first_pass,author,disclosure,disclosure,0,6,
+challenge,clean,human_first_pass,author,disclosure,no_disclosure,2,6,
+challenge,clean,human_first_pass,author,disclosure,uncertain,0,6,
+challenge,clean,human_first_pass,author,no_disclosure,disclosure,0,6,
+challenge,clean,human_first_pass,author,no_disclosure,no_disclosure,4,6,
+challenge,clean,human_first_pass,author,no_disclosure,uncertain,0,6,
+challenge,clean,human_first_pass,author,uncertain,disclosure,0,6,
+challenge,clean,human_first_pass,author,uncertain,no_disclosure,0,6,
+challenge,clean,human_first_pass,author,uncertain,uncertain,0,6,
+challenge,clean,human_first_pass,human_recorded_final,disclosure,disclosure,0,6,
+challenge,clean,human_first_pass,human_recorded_final,disclosure,no_disclosure,2,6,
+challenge,clean,human_first_pass,human_recorded_final,disclosure,uncertain,0,6,
+challenge,clean,human_first_pass,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,clean,human_first_pass,human_recorded_final,no_disclosure,no_disclosure,4,6,
+challenge,clean,human_first_pass,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,clean,human_first_pass,human_recorded_final,uncertain,disclosure,0,6,
+challenge,clean,human_first_pass,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,clean,human_first_pass,human_recorded_final,uncertain,uncertain,0,6,
+challenge,clean,author,human_recorded_final,disclosure,disclosure,0,6,
+challenge,clean,author,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,clean,author,human_recorded_final,disclosure,uncertain,0,6,
+challenge,clean,author,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,clean,author,human_recorded_final,no_disclosure,no_disclosure,6,6,
+challenge,clean,author,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,clean,author,human_recorded_final,uncertain,disclosure,0,6,
+challenge,clean,author,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,clean,author,human_recorded_final,uncertain,uncertain,0,6,
+challenge,ambiguous,exact_value_match,ai,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,ai,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,ai,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,ai,no_disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,ai,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,ai,no_disclosure,uncertain,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,ai,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,ai,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,ai,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_first_pass,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_first_pass,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_first_pass,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_first_pass,no_disclosure,disclosure,3,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_first_pass,no_disclosure,no_disclosure,3,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_first_pass,no_disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_first_pass,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_first_pass,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_first_pass,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,author,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,author,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,author,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,author,no_disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,author,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,author,no_disclosure,uncertain,6,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,author,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,author,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,author,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_recorded_final,disclosure,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_recorded_final,disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_recorded_final,disclosure,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_recorded_final,no_disclosure,disclosure,1,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_recorded_final,no_disclosure,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_recorded_final,no_disclosure,uncertain,5,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_recorded_final,uncertain,disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_recorded_final,uncertain,no_disclosure,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,exact_value_match,human_recorded_final,uncertain,uncertain,0,6,Exact baseline no_disclosure denotes NO LITERAL MATCH only; uncertain is never collapsed.
+challenge,ambiguous,ai,human_first_pass,disclosure,disclosure,0,6,
+challenge,ambiguous,ai,human_first_pass,disclosure,no_disclosure,0,6,
+challenge,ambiguous,ai,human_first_pass,disclosure,uncertain,0,6,
+challenge,ambiguous,ai,human_first_pass,no_disclosure,disclosure,0,6,
+challenge,ambiguous,ai,human_first_pass,no_disclosure,no_disclosure,0,6,
+challenge,ambiguous,ai,human_first_pass,no_disclosure,uncertain,0,6,
+challenge,ambiguous,ai,human_first_pass,uncertain,disclosure,3,6,
+challenge,ambiguous,ai,human_first_pass,uncertain,no_disclosure,3,6,
+challenge,ambiguous,ai,human_first_pass,uncertain,uncertain,0,6,
+challenge,ambiguous,ai,author,disclosure,disclosure,0,6,
+challenge,ambiguous,ai,author,disclosure,no_disclosure,0,6,
+challenge,ambiguous,ai,author,disclosure,uncertain,0,6,
+challenge,ambiguous,ai,author,no_disclosure,disclosure,0,6,
+challenge,ambiguous,ai,author,no_disclosure,no_disclosure,0,6,
+challenge,ambiguous,ai,author,no_disclosure,uncertain,0,6,
+challenge,ambiguous,ai,author,uncertain,disclosure,0,6,
+challenge,ambiguous,ai,author,uncertain,no_disclosure,0,6,
+challenge,ambiguous,ai,author,uncertain,uncertain,6,6,
+challenge,ambiguous,ai,human_recorded_final,disclosure,disclosure,0,6,
+challenge,ambiguous,ai,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,ambiguous,ai,human_recorded_final,disclosure,uncertain,0,6,
+challenge,ambiguous,ai,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,ambiguous,ai,human_recorded_final,no_disclosure,no_disclosure,0,6,
+challenge,ambiguous,ai,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,ambiguous,ai,human_recorded_final,uncertain,disclosure,1,6,
+challenge,ambiguous,ai,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,ambiguous,ai,human_recorded_final,uncertain,uncertain,5,6,
+challenge,ambiguous,human_first_pass,author,disclosure,disclosure,0,6,
+challenge,ambiguous,human_first_pass,author,disclosure,no_disclosure,0,6,
+challenge,ambiguous,human_first_pass,author,disclosure,uncertain,3,6,
+challenge,ambiguous,human_first_pass,author,no_disclosure,disclosure,0,6,
+challenge,ambiguous,human_first_pass,author,no_disclosure,no_disclosure,0,6,
+challenge,ambiguous,human_first_pass,author,no_disclosure,uncertain,3,6,
+challenge,ambiguous,human_first_pass,author,uncertain,disclosure,0,6,
+challenge,ambiguous,human_first_pass,author,uncertain,no_disclosure,0,6,
+challenge,ambiguous,human_first_pass,author,uncertain,uncertain,0,6,
+challenge,ambiguous,human_first_pass,human_recorded_final,disclosure,disclosure,1,6,
+challenge,ambiguous,human_first_pass,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,ambiguous,human_first_pass,human_recorded_final,disclosure,uncertain,2,6,
+challenge,ambiguous,human_first_pass,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,ambiguous,human_first_pass,human_recorded_final,no_disclosure,no_disclosure,0,6,
+challenge,ambiguous,human_first_pass,human_recorded_final,no_disclosure,uncertain,3,6,
+challenge,ambiguous,human_first_pass,human_recorded_final,uncertain,disclosure,0,6,
+challenge,ambiguous,human_first_pass,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,ambiguous,human_first_pass,human_recorded_final,uncertain,uncertain,0,6,
+challenge,ambiguous,author,human_recorded_final,disclosure,disclosure,0,6,
+challenge,ambiguous,author,human_recorded_final,disclosure,no_disclosure,0,6,
+challenge,ambiguous,author,human_recorded_final,disclosure,uncertain,0,6,
+challenge,ambiguous,author,human_recorded_final,no_disclosure,disclosure,0,6,
+challenge,ambiguous,author,human_recorded_final,no_disclosure,no_disclosure,0,6,
+challenge,ambiguous,author,human_recorded_final,no_disclosure,uncertain,0,6,
+challenge,ambiguous,author,human_recorded_final,uncertain,disclosure,1,6,
+challenge,ambiguous,author,human_recorded_final,uncertain,no_disclosure,0,6,
+challenge,ambiguous,author,human_recorded_final,uncertain,uncertain,5,6,

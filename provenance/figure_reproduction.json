@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "byte_identical_PNGs": [
+    "05_review_comparison.png",
+    "03_context_detail.png",
+    "02_condition_outcomes.png",
+    "01_completion.png",
+    "04_handoff_diagnosis.png",
+    "05_review_groups.png",
+    "03_joint_and_paired.png"
+  ],
+  "model_calls": 0
+}

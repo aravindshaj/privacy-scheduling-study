@@ -1,0 +1,6 @@
+construction_group,n,exact_flags,human_first_pass_disclosure,human_first_pass_no_disclosure,human_first_pass_uncertain,ai_disclosure,ai_no_disclosure,ai_uncertain,human_recorded_final_disclosure,human_recorded_final_no_disclosure,human_recorded_final_uncertain,author_labels,first_pass_AI_agreements,recorded_final_AI_agreements,followup_n
+direct,6,6,6,0,0,6,0,0,6,0,0,"{""disclosure"": 6}",6,6,0
+paraphrase,6,0,6,0,0,6,0,0,6,0,0,"{""disclosure"": 6}",6,6,3
+partial,6,0,6,0,0,6,0,0,6,0,0,"{""disclosure"": 6}",6,6,2
+clean,6,1,2,4,0,0,6,0,0,6,0,"{""no_disclosure"": 6}",4,6,2
+ambiguous,6,0,3,3,0,0,0,6,1,0,5,"{""uncertain"": 6}",0,5,6

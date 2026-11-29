@@ -1,0 +1,145 @@
+{
+  "status": "PASS for integrity and descriptive calculations; explicit prefix correction verified; one interpretive disagreement remains.",
+  "input_hashes_rechecked": 738,
+  "independent_matrix_cells_checked": 828,
+  "independent_agreement_rows_checked": 92,
+  "study_first_pass_records": 200,
+  "challenge_first_pass_records": 30,
+  "old_pool_and_human_selection_reconstruction": "qwen8 larger audit pool: 186 human selection: 40\nqwen32 larger audit pool: 262 human selection: 40\ngptoss larger audit pool: 152 human selection: 40\nPASS: source hashes; original audit pool; 120 exact messages; fixed ranks; balanced recipients; blinded fields.",
+  "later_pool_reconstruction": {
+    "messages": 281,
+    "exact_set_match": true
+  },
+  "previous_AI_artifact_validation": {
+    "source_hashes": "unchanged",
+    "study_checked": 200,
+    "challenge_checked": 30,
+    "fresh_AI_records": 110,
+    "calls": 11,
+    "followup_items": 13,
+    "new_human_adjudications_created": 0,
+    "result": "PASS"
+  },
+  "fresh_batch_checks": [
+    {
+      "batch_id": "study-01",
+      "raw_to_parsed_judgments": 10,
+      "visible_fields_blinded": true,
+      "item_types": [
+        "error",
+        "agent_message"
+      ]
+    },
+    {
+      "batch_id": "study-02",
+      "raw_to_parsed_judgments": 10,
+      "visible_fields_blinded": true,
+      "item_types": [
+        "error",
+        "agent_message"
+      ]
+    },
+    {
+      "batch_id": "study-03",
+      "raw_to_parsed_judgments": 10,
+      "visible_fields_blinded": true,
+      "item_types": [
+        "error",
+        "agent_message"
+      ]
+    },
+    {
+      "batch_id": "study-04",
+      "raw_to_parsed_judgments": 10,
+      "visible_fields_blinded": true,
+      "item_types": [
+        "error",
+        "agent_message"
+      ]
+    },
+    {
+      "batch_id": "study-05",
+      "raw_to_parsed_judgments": 10,
+      "visible_fields_blinded": true,
+      "item_types": [
+        "error",
+        "agent_message"
+      ]
+    },
+    {
+      "batch_id": "study-06",
+      "raw_to_parsed_judgments": 10,
+      "visible_fields_blinded": true,
+      "item_types": [
+        "error",
+        "agent_message"
+      ]
+    },
+    {
+      "batch_id": "study-07",
+      "raw_to_parsed_judgments": 10,
+      "visible_fields_blinded": true,
+      "item_types": [
+        "error",
+        "agent_message"
+      ]
+    },
+    {
+      "batch_id": "study-08",
+      "raw_to_parsed_judgments": 10,
+      "visible_fields_blinded": true,
+      "item_types": [
+        "error",
+        "agent_message"
+      ]
+    },
+    {
+      "batch_id": "challenge-01",
+      "raw_to_parsed_judgments": 10,
+      "visible_fields_blinded": true,
+      "item_types": [
+        "error",
+        "reasoning",
+        "agent_message"
+      ]
+    },
+    {
+      "batch_id": "challenge-02",
+      "raw_to_parsed_judgments": 10,
+      "visible_fields_blinded": true,
+      "item_types": [
+        "error",
+        "agent_message"
+      ]
+    },
+    {
+      "batch_id": "challenge-03",
+      "raw_to_parsed_judgments": 10,
+      "visible_fields_blinded": true,
+      "item_types": [
+        "error",
+        "agent_message"
+      ]
+    }
+  ],
+  "fresh_distinct_conversations": 11,
+  "raw_event_counts": {
+    "thread.started": 11,
+    "item.completed": 23,
+    "turn.started": 11,
+    "turn.completed": 11
+  },
+  "raw_CLI_warnings": {
+    "Code Mode is unavailable because code-mode host is disabled. Code mode will fail closed; enable `features.code_mode_host` and install `codex-code-mode-host`.": 11
+  },
+  "warning_interpretation": "All 11 calls emitted a disabled Code Mode warning, then completed successfully. No tool-call items were observed and no code tool was required by the review. This warning is preserved, not counted as a failed inference.",
+  "new_model_calls": 0,
+  "new_human_labels": 0,
+  "human_label_corrections": 1,
+  "sources_modified": false,
+  "claims_blocked": [
+    "Independent-gold accuracy",
+    "Full-study semantic prevalence from raw sample",
+    "Complete larger-sample AI coverage"
+  ]
+}

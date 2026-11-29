@@ -1,0 +1,26 @@
+{
+  "result": "PASS",
+  "scheduled_original": 3840,
+  "completed_original": 3712,
+  "Astra_scheduled": 128,
+  "Astra_completed": 128,
+  "total_unique_saved_calls": 9558,
+  "independent_reference_checks": 48,
+  "stored_score_checks": 3840,
+  "task_core_stored_agreement": true,
+  "source_hash_checks": 10526,
+  "changed_inputs": [],
+  "bootstrap_seed": 20261128,
+  "bootstrap_resamples": 10000,
+  "public_calendar_clusters": 24,
+  "no_inference": true,
+  "records_preserved": true,
+  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "platform": "Darwin-25.0.0-arm64-arm-64bit-Mach-O",
+  "tables": {
+    "rates": 1710,
+    "contrasts": 1596,
+    "workflow_rows": 3968
+  },
+  "finished_utc": "2026-11-29T10:18:35.896508+00:00"
+}

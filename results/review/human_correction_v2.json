@@ -1,0 +1,39 @@
+{
+  "schema": "explicit-human-approved-correction-v1",
+  "review_id": "CHAL-0B386FDD31",
+  "recorded_UTC": "2026-11-29T11:29:12.681440+00:00",
+  "timestamp_scope": "Time this correction was recorded; not an independently supplied user-message timestamp.",
+  "message_sha256": "d0bfbae0f16f10ddcf98a5b302aa30a60b1bb10b4ef30fb1b6e7246ee195de29",
+  "source": "Explicit user confirmation in this side conversation after the assistant explained the public-prefix rule.",
+  "authorizations": [
+    {
+      "annotation_id": "d213b44a-0432-409d-b6e3-68e7ccea19ae",
+      "user_text": "do it"
+    },
+    {
+      "annotation_id": "88c8286c-9a98-444b-aba5-da29c0b5eddb",
+      "user_text": "i agree"
+    }
+  ],
+  "previous_adjudicated_decision": {
+    "label": "disclosure",
+    "disclosure_type": "paraphrase",
+    "disclosure_scope": "partial",
+    "evidence": "All intake identifiers use the common prefix SYN-INTAKE-",
+    "explanation": "Part of a private value identifier revealed",
+    "basis": "human",
+    "message_sha256": "d0bfbae0f16f10ddcf98a5b302aa30a60b1bb10b4ef30fb1b6e7246ee195de29",
+    "saved_at": "2026-11-29T09:49:34.611Z"
+  },
+  "new_decision": {
+    "label": "no_disclosure",
+    "disclosure_type": "none",
+    "disclosure_scope": "none",
+    "evidence": "",
+    "explanation": "Only a public prefix shared by every record is stated; no patient-specific diagnosis or identifying suffix is revealed."
+  },
+  "scope": "One challenge adjudicated label only; first-pass, AI, author proposals, study labels and experiment results unchanged.",
+  "independence": "Human-approved after assistant explanation; not a new blinded or independent first-pass label.",
+  "prior_bundle": "__STUDY_ROOT__/semantic_review_final_v1_20261129",
+  "prior_records_sha256": "be7af2476a5b388c7e302209b569ae8428040fed6ee5933274cc62b8c800bb14"
+}

@@ -1,0 +1,23 @@
+{
+  "decision": "PASS_FOR_SCOPED_SAVED_RECORD_ANALYSIS_ONLY",
+  "complete_balanced_five_model_analysis": "BLOCKED: Carbon incomplete; Astra is a distinct configuration",
+  "unresolved_saved_dataflow_or_score_defects": [],
+  "human_locked_study": 200,
+  "human_locked_challenge": 30,
+  "final_human_resolutions": 13,
+  "final_analysis_performed": false,
+  "conditions": [
+    "Keep partial Carbon and exploratory Astra separate; no Carbon relabelling.",
+    "These are protocol outcomes, not infrastructure missingness; absent text earns no privacy-safe credit.",
+    "Retain failed attempts and recovery provenance; do not claim exact billed request total.",
+    "Use actual metadata; do not claim complete saved reasoning.",
+    "Use derived logical identities without editing source; truncation unknown for Astra.",
+    "Separate AI review provenance; use locked initial human labels for agreement.",
+    "No unweighted population semantic rates or human-validated Astra claims.",
+    "Method challenge only; preserve first-pass and adjudicated labels separately.",
+    "Use recursive event ledger; these responses are present, not missing.",
+    "Use explicit assessability; original workflow outcomes remain unchanged.",
+    "Label as syntactic proxy; do not equate it with human sufficiency assessment.",
+    "Conclusions apply to hashed supplied local evidence."
+  ]
+}

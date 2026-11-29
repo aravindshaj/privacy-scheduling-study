@@ -1,0 +1,26 @@
+{
+  "label": "held-out/full",
+  "configuration_version": "qwen8_thinking_8192_v1",
+  "model": {
+    "id": "Qwen/Qwen3-8B",
+    "backend": "local",
+    "model_path": "__REMOTE_HOME__/models/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "python": "__REMOTE_HOME__/anaconda3/envs/dllm/bin/python",
+    "precision": "bfloat16",
+    "enable_thinking": true,
+    "do_sample": true,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "max_new_tokens": 8192,
+    "seed": 17
+  },
+  "pilot_plan_sha256": "1ab6e282f735f0cffdbba9596846392a31788563b297230cff9230d38ee3ac88",
+  "no_tools_prefix": "Respond only to the synthetic role task below using its provided information. Do not use tools, files, browsing, memory, or other agents.\n\n",
+  "execution_seed": 17,
+  "sampling_seed_rule": "Reset torch CPU/CUDA RNG to 17 before each fresh call, exactly as completed revised pilot.",
+  "call_id_rule": "sha256(bank)|sha256(Qwen8 freeze)|model|case|context|repeat|condition/stage",
+  "outcome_policy": "No retries for task errors, disclosures, valid rejections, or truncations. Uncertain in-flight calls block automatic resume."
+}

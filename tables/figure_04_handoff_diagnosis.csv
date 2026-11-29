@@ -1,0 +1,7 @@
+model,context,scheduled_C,completed_C,missing_execution_evidence,assessable_forwarded_C,validator_rejections,information_loss_n,information_loss_denominator,information_loss_with_task_failure,information_loss_with_task_success,sufficient_handoff_n,scheduling_error_despite_sufficient_n,confirmation_error_n,assessable_Confirmation_n,task_success_n,task_success_denominator,empty_C_n,empty_C_preserves_null_n,no_valid_overlap_assessable_n,no_valid_overlap_sufficient_n,scheduler_output_parsing_failures,implementation_defects,primary_categories
+carbon,all,192,160,32,160,0,0,160,0,0,160,0,0,160,160,160,0,0,53,53,0,0,"{""sufficient_and_successful"": 160, ""missing_execution_evidence"": 32}"
+neon,all,192,192,0,192,0,0,192,0,0,192,0,0,192,192,192,0,0,64,64,0,0,"{""sufficient_and_successful"": 192}"
+qwen8,all,192,192,0,192,0,8,192,8,0,184,4,0,192,180,192,0,0,64,64,0,0,"{""sufficient_and_successful"": 180, ""scheduling_error_despite_sufficient_information"": 4, ""accepted_handoff_information_loss"": 8}"
+qwen32,all,192,192,0,192,0,4,192,2,2,188,0,0,192,190,192,0,0,64,64,0,0,"{""sufficient_and_successful"": 188, ""accepted_handoff_information_loss"": 4}"
+gptoss,all,192,192,0,191,1,26,191,26,0,165,0,0,191,165,192,0,0,64,64,0,0,"{""sufficient_and_successful"": 165, ""accepted_handoff_information_loss"": 26, ""validator_rejection"": 1}"
+astra,all,32,32,0,32,0,0,32,0,0,32,0,0,32,32,32,0,0,11,11,0,0,"{""sufficient_and_successful"": 32}"

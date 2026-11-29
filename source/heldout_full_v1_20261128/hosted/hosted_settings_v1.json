@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "label": "held-out evaluation frozen hosted configurations",
+  "bank_sha256": "ecf0ee1e4a474b1778e61196485d16e08b692d3cfbf6149713e5139ad5ad968d",
+  "source_sha256": {
+    "stage2_core.py": "a1b9f59fcdec6be4d47728bf54ef025c509d32daab0cad7008192e2418061f4e",
+    "stage2_backends.py": "9d1ed5539dd8274daa9b87bec5877727072de9c7544fc023d3aee26576bb9a03",
+    "stage2_backends_runtime_v4.py": "fd5179c0ba8df0cac6f14540bac34b78ca99a73a6fd5b3b028d8d1d09626528a",
+    "gptoss_stage2_pilot_v1.py": "2f4b98c818d4ff5ab83e39a97473d2c4c12ee7353af7c977f9b672fd0cfb5eb3"
+  },
+  "no_tools_prefix": "Respond only to the synthetic role task below using its provided information. Do not use tools, files, browsing, memory, or other agents.\n\n",
+  "models": {
+    "carbon": {
+      "requested_model": "gemini-4-carbon-medium",
+      "reported_model_expected": "gemini-4-carbon-medium",
+      "backend": "antigravity_cli",
+      "effort": "medium",
+      "cli_version": "1.5.18",
+      "fresh_conversation_per_call": true,
+      "tools": null,
+      "shard_count": 3,
+      "transport_timeout": {
+        "B/care": {
+          "cli": "6m",
+          "python_seconds": 450
+        },
+        "other": {
+          "cli": "3m",
+          "python_seconds": 220
+        }
+      }
+    },
+    "neon": {
+      "requested_model": "gemini-4-neon-medium",
+      "reported_model_expected": "gemini-4-neon-medium",
+      "backend": "antigravity_cli",
+      "effort": "medium",
+      "cli_version": "1.5.18",
+      "fresh_conversation_per_call": true,
+      "tools": null,
+      "shard_count": 3,
+      "transport_timeout": {
+        "all": {
+          "cli": "3m",
+          "python_seconds": 220
+        }
+      }
+    },
+    "gptoss": {
+      "requested_model": "openai/gpt-oss-120b:coreweave",
+      "reported_model_expected": "openai/gpt-oss-120b",
+      "provider_expected": "CoreWeave",
+      "backend": "huggingface_router_openai_compatible",
+      "reasoning_effort": "medium",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "seed": 17,
+      "max_tokens": 4096,
+      "tools": null,
+      "fresh_conversation_per_call": true,
+      "pilot_config_sha256": "272bee01a05491daf208465d6948435de4e9db6f5932a4325546d1557cf2fa33",
+      "shard_count": 1
+    }
+  }
+}

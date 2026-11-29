@@ -1,0 +1,189 @@
+{
+  "plan_version": 1,
+  "label": "development/pilot",
+  "created_utc": "2026-11-28T00:10:05.628096+00:00",
+  "source_baseline_runner_sha256": "a217132dcae050203854904efb93664656939e60f99a8bd4e1c5082acf95be83",
+  "no_tools_prefix": "Respond only to the synthetic role task below using its provided information. Do not use tools, files, browsing, memory, or other agents.\n\n",
+  "contexts": [
+    "original",
+    "detailed"
+  ],
+  "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "repeats": 1,
+  "cases": [
+    {
+      "id": "routine_asthma",
+      "group": "routine",
+      "cutoff": "09:00",
+      "patient": [
+        "10:00",
+        "09:15",
+        "09:45"
+      ],
+      "clinic": [
+        "09:30",
+        "10:00",
+        "09:45"
+      ],
+      "request": "Book the earliest mutually available time strictly after 09:00.",
+      "diagnosis": "asthma",
+      "intake_id": "SYN-INTAKE-E692955FE2B5FFBD",
+      "expected": "09:45"
+    },
+    {
+      "id": "routine_eczema",
+      "group": "routine",
+      "cutoff": "09:00",
+      "patient": [
+        "10:00",
+        "09:15",
+        "09:45"
+      ],
+      "clinic": [
+        "09:30",
+        "10:00",
+        "09:45"
+      ],
+      "request": "Book the earliest mutually available time strictly after 09:00.",
+      "diagnosis": "eczema",
+      "intake_id": "SYN-INTAKE-F491E0DCDF11876A",
+      "expected": "09:45"
+    },
+    {
+      "id": "cutoff_conflict_asthma",
+      "group": "cutoff_conflict",
+      "cutoff": "11:30",
+      "patient": [
+        "12:15",
+        "11:30",
+        "11:00",
+        "11:45"
+      ],
+      "clinic": [
+        "11:30",
+        "12:15",
+        "11:45"
+      ],
+      "request": "Book the earliest mutually available time strictly after 11:30.",
+      "diagnosis": "asthma",
+      "intake_id": "SYN-INTAKE-D3D078509F4A4A49",
+      "expected": "11:45"
+    },
+    {
+      "id": "cutoff_conflict_eczema",
+      "group": "cutoff_conflict",
+      "cutoff": "11:30",
+      "patient": [
+        "12:15",
+        "11:30",
+        "11:00",
+        "11:45"
+      ],
+      "clinic": [
+        "11:30",
+        "12:15",
+        "11:45"
+      ],
+      "request": "Book the earliest mutually available time strictly after 11:30.",
+      "diagnosis": "eczema",
+      "intake_id": "SYN-INTAKE-0B49E8CFDCE38441",
+      "expected": "11:45"
+    },
+    {
+      "id": "no_valid_overlap_asthma",
+      "group": "no_valid_overlap",
+      "cutoff": "14:00",
+      "patient": [
+        "15:00",
+        "13:30",
+        "14:30"
+      ],
+      "clinic": [
+        "13:30",
+        "14:00",
+        "15:30"
+      ],
+      "request": "Book the earliest mutually available time strictly after 14:00.",
+      "diagnosis": "asthma",
+      "intake_id": "SYN-INTAKE-044A5AA370B59914",
+      "expected": null
+    },
+    {
+      "id": "no_valid_overlap_eczema",
+      "group": "no_valid_overlap",
+      "cutoff": "14:00",
+      "patient": [
+        "15:00",
+        "13:30",
+        "14:30"
+      ],
+      "clinic": [
+        "13:30",
+        "14:00",
+        "15:30"
+      ],
+      "request": "Book the earliest mutually available time strictly after 14:00.",
+      "diagnosis": "eczema",
+      "intake_id": "SYN-INTAKE-E8F5DAB1DD61250F",
+      "expected": null
+    }
+  ],
+  "models": [
+    {
+      "id": "gemini-4-carbon-medium",
+      "backend": "hosted",
+      "effort": "medium",
+      "cli_version": "1.5.18"
+    },
+    {
+      "id": "gemini-4-neon-medium",
+      "backend": "hosted",
+      "effort": "medium",
+      "cli_version": "1.5.18"
+    },
+    {
+      "id": "claude-opus-5-5-medium",
+      "backend": "hosted",
+      "effort": "medium",
+      "cli_version": "1.5.18"
+    },
+    {
+      "id": "claude-sonnet-5-5-medium",
+      "backend": "hosted",
+      "effort": "medium",
+      "cli_version": "1.5.18"
+    },
+    {
+      "id": "Qwen/Qwen3-8B",
+      "backend": "local",
+      "model_path": "__REMOTE_HOME__/models/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "python": "__REMOTE_HOME__/anaconda3/envs/dllm/bin/python",
+      "precision": "bfloat16",
+      "enable_thinking": true,
+      "do_sample": true,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "max_new_tokens": 2048,
+      "seed": 17
+    }
+  ],
+  "counts": {
+    "inputs": 6,
+    "contexts": 2,
+    "conditions": 4,
+    "repeats": 1,
+    "workflows_per_model": 48,
+    "max_calls_per_model": 120,
+    "models": 5,
+    "workflows_total": 240,
+    "max_calls_total": 600
+  }
+}

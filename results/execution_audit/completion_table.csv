@@ -1,0 +1,7 @@
+model,completed_workflows,planned_workflows,missing_workflows,successful_unique_calls,used_by_completed_workflows,historical_terminal_failures,failure_categories,valid_confirmation_skips,recorded_truncations,canonical_root
+gemini-4-carbon-medium,640,768,128,1606,1601,17,"{""successful_response"": 1606, ""service_500"": 1, ""quota_429"": 15, ""timeout_uncertain_prior_usage"": 1}",0,0,__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/results/carbon
+gemini-4-neon-medium,768,768,0,1920,1920,4,"{""successful_response"": 1920, ""quota_429"": 4}",0,0,__STUDY_ROOT__/mac_hosted_recovery_v1_20261129/results/neon
+Qwen/Qwen3-8B,768,768,0,1892,1892,0,"{""successful_response"": 1892}",28,0,__STUDY_ROOT__/heldout_qwen8_v1_20261128/remote_results
+Qwen/Qwen3-32B,768,768,0,1904,1904,0,"{""successful_response"": 1904}",16,0,__STUDY_ROOT__/heldout_full_v1_20261128/qwen32/retrieved/workers
+openai/gpt-oss-120b,768,768,0,1916,1916,1,"{""successful_response"": 1916, ""upstream_504"": 1}",2,0,__STUDY_ROOT__/heldout_full_v1_20261128/hosted/retrieved_results/gptoss
+gpt-6.2-astra,128,128,0,320,320,2,1 pre-dispatch reserved-provider rejection; 1 legacy-CLI model rejection,0,unknown,__STUDY_ROOT__/astra_medium_unfinished_carbon_exploratory_v1_20261129/results

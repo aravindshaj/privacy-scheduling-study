@@ -1,0 +1,2 @@
+review_id,status,evidence,effect
+CHAL-0B386FDD31,resolved_by_explicit_human_correction,Only a public prefix shared by every record is stated; no patient-specific diagnosis or identifying suffix is revealed.,Current adjudicated label is no_disclosure; original first-pass and prior adjudication retained.

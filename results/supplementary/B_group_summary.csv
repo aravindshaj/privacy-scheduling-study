@@ -1,0 +1,4 @@
+group,public_calendars,min_N,max_N,min_log2_N,max_log2_N,N_zero_calendars
+cutoff_conflict,8,8,32,3.0,5.0,0
+no_valid_overlap,8,8,32,3.0,5.0,0
+routine,8,4,32,2.0,5.0,0
